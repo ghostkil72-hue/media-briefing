@@ -1,5 +1,5 @@
 {
-"updated": "2026-11-28 07:51",
+"updated": "2026-11-29 07:39",
 "sources": {
 "assembly": {
 "label": "국회 공지사항",
@@ -305,11 +305,20 @@
 "summary": ""
 }
 ],
-"lastOk": "2026-11-28 07:51"
+"lastOk": "2026-11-29 07:39"
 },
 "schedule": {
 "label": "청와대 공개일정",
 "items": [
+{
+"title": "11:30 동해 GS AI데이터센터 착공식 · 14:40 강릉 천연물 바이오 연구소 현장 방문 및 직원 격려",
+"date": "2026-11-28",
+"url": "https://www.president.go.kr/schedule",
+"items": [
+"11:30 동해 GS AI데이터센터 착공식",
+"14:40 강릉 천연물 바이오 연구소 현장 방문 및 직원 격려"
+]
+},
 {
 "title": "15:00 사회대개혁위원회 출범 1주년 간담회",
 "date": "2026-11-27",
@@ -513,11 +522,29 @@
 ]
 }
 ],
-"lastOk": "2026-11-28 07:51"
+"lastOk": "2026-11-29 07:39"
 },
 "briefing": {
 "label": "청와대 브리핑",
 "items": [
+{
+"title": "이재명 대통령, 강릉시 연곡면 지하수저류댐 공사 현장 방문 관련 전예현 부대변인 서면 브리핑",
+"date": "2026-11-28",
+"url": "https://www.president.go.kr/briefings/QZDc91Ez",
+"summary": "11월 28일(토) 강릉 천연물 바이오 연구소 방문을 마친 이재명 대통령은 곧바로 강릉시 연곡면에 위치한 지하수저류댐 공사 현장을 찾아 사업 추진 현황을 점검했습니다. 현장에는 우상호 강원도지사와 김중남 강릉시장이 동행했습니다. 연곡면 지하수저류댐은 기후적 특성으로 인해 빈번하게 발생하"
+},
+{
+"title": "이재명 대통령, 강릉 천연물 바이오 연구소 방문 및 직원 격려 일정 관련 전예현 부대변인 서면 브리핑",
+"date": "2026-11-28",
+"url": "https://www.president.go.kr/briefings/8RogLYMn",
+"summary": "11월 28일(토) 강릉 주문진 시장을 찾아 시민들을 만난 이재명 대통령은 이어 한국과학기술연구원(KIST) 강릉분원인 '강릉 천연물 바이오 연구소'를 방문했습니다. 강릉 천연물 바이오 연구소는 강원 지역의 주력산업인 천연물 바이오산업의 연구 거점입니다. 특히 지역 내 대학·병원·기업과"
+},
+{
+"title": "이재명 대통령, 강릉 주문진건어물시장 방문 관련 전예현 부대변인 서면 브리핑",
+"date": "2026-11-28",
+"url": "https://www.president.go.kr/briefings/qGvKgnQ8",
+"summary": "이재명 대통령은 오늘(28일) 오후, 동해시 GS AIDC 착공식에 참석한 뒤 강릉시 주문진건어물시장을 찾아 시민들과 소통하며 연말 장바구니 물가와 민생 상황을 살폈습니다. 주문진건어물시장은 주문진항 인근에 위치한 건어물 특화 시장으로, 동해안 특산 건어물 등 지역 특화상품으로 경쟁력을"
+},
 {
 "title": "이재명 대통령, 사회대개혁위원회 출범 1주년 간담회 관련 안귀령 부대변인 서면브리핑",
 "date": "2026-11-27",
@@ -1023,7 +1050,7 @@
 "summary": "이재명 대통령은 오늘 오후 청와대에서 장관급 인사 7명 및 중대범죄수사청장에게 임명장을 수여했습니다. 대상자는 아래와 같습니다. 1. 송두환 10·29 이태원참사 진상규명과 재발 방지를 위한 특별조사위원회 위원장(임명) 2. 이형일 부총리 겸 재정경제부 장관(임명) 3. 강신철 국방부 "
 }
 ],
-"lastOk": "2026-11-28 07:51"
+"lastOk": "2026-11-29 07:39"
 },
 "kmcc": {
 "label": "방미통위 공지사항",
@@ -1032,6 +1059,11 @@
 "title": "(방송미디어통신사무소 공고 제2026-134호) 재산(예금) 압류 통지서 반송에 따른 공시송달",
 "date": "2026-11-27",
 "url": "https://www.kmcc.go.kr/user.do;jsessionid=1sBpoYdoiEdAvqbrAEW1FbWIH6hAiw1pB8hokN9V.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69828"
+},
+{
+"title": "(방송미디어통신사무소 공고 제2026-134호) 재산(예금) 압류 통지서 반송에 따른 공시송달",
+"date": "2026-11-27",
+"url": "https://www.kmcc.go.kr/user.do;jsessionid=MfdLhD62L82zIRaoV-4M5t215uXImqhL8RM1dVV5.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69828"
 },
 {
 "title": "방송미디어통신위원회 자율기구 운영성과",
@@ -1047,6 +1079,11 @@
 "title": "방송미디어통신위원회 자율기구 운영성과",
 "date": "2026-11-25",
 "url": "https://www.kmcc.go.kr/user.do;jsessionid=1sBpoYdoiEdAvqbrAEW1FbWIH6hAiw1pB8hokN9V.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69837"
+},
+{
+"title": "방송미디어통신위원회 자율기구 운영성과",
+"date": "2026-11-25",
+"url": "https://www.kmcc.go.kr/user.do;jsessionid=MfdLhD62L82zIRaoV-4M5t215uXImqhL8RM1dVV5.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69837"
 },
 {
 "title": "(방송미디어통신사무소 공고 제2026-132호)과태료 고지서 및 독촉장 반송에 따른 공시송달",
@@ -1094,6 +1131,16 @@
 "url": "https://www.kmcc.go.kr/user.do;jsessionid=1sBpoYdoiEdAvqbrAEW1FbWIH6hAiw1pB8hokN9V.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69773"
 },
 {
+"title": "(방송미디어통신사무소 공고 제2026-131호)정보통신망법 위반에 따른 과태료 사전통지 및 의견제출 알림 공시송달",
+"date": "2026-11-24",
+"url": "https://www.kmcc.go.kr/user.do;jsessionid=MfdLhD62L82zIRaoV-4M5t215uXImqhL8RM1dVV5.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69771"
+},
+{
+"title": "(방송미디어통신사무소 공고 제2026-132호)과태료 고지서 및 독촉장 반송에 따른 공시송달",
+"date": "2026-11-24",
+"url": "https://www.kmcc.go.kr/user.do;jsessionid=MfdLhD62L82zIRaoV-4M5t215uXImqhL8RM1dVV5.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69773"
+},
+{
 "title": "(방송미디어통신사무소 공고 제2026-130호) 과태료 고지서 및 독촉장 반송에 따른 공시송달",
 "date": "2026-11-23",
 "url": "https://www.kmcc.go.kr/user.do;jsessionid=qmkBjHM5zah8Z_U47wbDhwXUGODskJBJxPIK7yhs.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69761"
@@ -1117,6 +1164,11 @@
 "title": "(방송미디어통신사무소 공고 제2026-130호) 과태료 고지서 및 독촉장 반송에 따른 공시송달",
 "date": "2026-11-23",
 "url": "https://www.kmcc.go.kr/user.do;jsessionid=1sBpoYdoiEdAvqbrAEW1FbWIH6hAiw1pB8hokN9V.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69761"
+},
+{
+"title": "(방송미디어통신사무소 공고 제2026-130호) 과태료 고지서 및 독촉장 반송에 따른 공시송달",
+"date": "2026-11-23",
+"url": "https://www.kmcc.go.kr/user.do;jsessionid=MfdLhD62L82zIRaoV-4M5t215uXImqhL8RM1dVV5.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69761"
 },
 {
 "title": "(방송미디어통신사무소 공고 제2026-128호)재산(예금) 압류 통지서 반송에 따른 공시송달",
@@ -1157,6 +1209,11 @@
 "title": "(방송미디어통신사무소 공고 제2026-128호)재산(예금) 압류 통지서 반송에 따른 공시송달",
 "date": "2026-11-20",
 "url": "https://www.kmcc.go.kr/user.do;jsessionid=1sBpoYdoiEdAvqbrAEW1FbWIH6hAiw1pB8hokN9V.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69775"
+},
+{
+"title": "(방송미디어통신사무소 공고 제2026-128호)재산(예금) 압류 통지서 반송에 따른 공시송달",
+"date": "2026-11-20",
+"url": "https://www.kmcc.go.kr/user.do;jsessionid=MfdLhD62L82zIRaoV-4M5t215uXImqhL8RM1dVV5.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69775"
 },
 {
 "title": "(방송미디어통신위원회 공고 제2026-290호) 상품판매형 방송채널사용사업 변경승인 심사 관련 시청자 의견 반영 여부 및 심사 결과 공표",
@@ -1289,6 +1346,16 @@
 "url": "https://www.kmcc.go.kr/user.do;jsessionid=1sBpoYdoiEdAvqbrAEW1FbWIH6hAiw1pB8hokN9V.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69743"
 },
 {
+"title": "(방송미디어통신위원회 공고 제2026-290호) 상품판매형 방송채널사용사업 변경승인 심사 관련 시청자 의견 반영 여부 및 심사 결과 공표",
+"date": "2026-11-16",
+"url": "https://www.kmcc.go.kr/user.do;jsessionid=MfdLhD62L82zIRaoV-4M5t215uXImqhL8RM1dVV5.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69749"
+},
+{
+"title": "(방송미디어통신사무소 공고 제2026-126호) 과태료 고지서 및 독촉장 반송에 따른 공시송달",
+"date": "2026-11-16",
+"url": "https://www.kmcc.go.kr/user.do;jsessionid=MfdLhD62L82zIRaoV-4M5t215uXImqhL8RM1dVV5.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69743"
+},
+{
 "title": "(방송미디어통신사무소 공고 제2026-125호)재산(예금) 압류 통지서 반송에 따른 공시송달",
 "date": "2026-11-12",
 "url": "https://www.kmcc.go.kr/user.do;jsessionid=g6SVdD-rlvUe9dti8l7EplZYDhwZgkYVIg30KCcw.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69711"
@@ -1372,6 +1439,11 @@
 "title": "(방송미디어통신사무소 공고 제2026-125호)재산(예금) 압류 통지서 반송에 따른 공시송달",
 "date": "2026-11-12",
 "url": "https://www.kmcc.go.kr/user.do;jsessionid=1sBpoYdoiEdAvqbrAEW1FbWIH6hAiw1pB8hokN9V.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69711"
+},
+{
+"title": "(방송미디어통신사무소 공고 제2026-125호)재산(예금) 압류 통지서 반송에 따른 공시송달",
+"date": "2026-11-12",
+"url": "https://www.kmcc.go.kr/user.do;jsessionid=MfdLhD62L82zIRaoV-4M5t215uXImqhL8RM1dVV5.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69711"
 },
 {
 "title": "(방송미디어통신사무소 공고 제2026-124호)과태료 고지서 및 독촉장 반송에 따른 공시송달",
@@ -1462,6 +1534,11 @@
 "title": "(방송미디어통신사무소 공고 제2026-124호)과태료 고지서 및 독촉장 반송에 따른 공시송달",
 "date": "2026-11-10",
 "url": "https://www.kmcc.go.kr/user.do;jsessionid=1sBpoYdoiEdAvqbrAEW1FbWIH6hAiw1pB8hokN9V.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69670"
+},
+{
+"title": "(방송미디어통신사무소 공고 제2026-124호)과태료 고지서 및 독촉장 반송에 따른 공시송달",
+"date": "2026-11-10",
+"url": "https://www.kmcc.go.kr/user.do;jsessionid=MfdLhD62L82zIRaoV-4M5t215uXImqhL8RM1dVV5.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69670"
 },
 {
 "title": "정보통신망법 위반에 따른 과태료 사전통지 및 의견제출 알림 공시송달(방송미디어통신사무고 공고 제2026-123호)",
@@ -1727,63 +1804,55 @@
 "title": "2026년 하반기 모범공무원(일반직) 정부포상 추천후보자 공개검증",
 "date": "2026-11-02",
 "url": "https://www.kmcc.go.kr/user.do;jsessionid=fcj3kmURyRokD_iJT6eXjuKmVfvyjcGQO6k7iUPv.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69653"
-},
-{
-"title": "(방송미디어통신위원회 공고 제2026-284호)「2026 방송미디어통신위원회 방송대상」 정부시상 후보작 공개검증",
-"date": "2026-11-02",
-"url": "https://www.kmcc.go.kr/user.do;jsessionid=fcj3kmURyRokD_iJT6eXjuKmVfvyjcGQO6k7iUPv.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69651"
-},
-{
-"title": "2026년 하반기 모범공무원(일반직) 정부포상 추천후보자 공개검증",
-"date": "2026-11-02",
-"url": "https://www.kmcc.go.kr/user.do;jsessionid=fF13Cojocek2IcIlewWrTm1TvJzdQmWXHoswUeb6.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69653"
-},
-{
-"title": "(방송미디어통신위원회 공고 제2026-284호)「2026 방송미디어통신위원회 방송대상」 정부시상 후보작 공개검증",
-"date": "2026-11-02",
-"url": "https://www.kmcc.go.kr/user.do;jsessionid=fF13Cojocek2IcIlewWrTm1TvJzdQmWXHoswUeb6.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69651"
-},
-{
-"title": "2026년 하반기 모범공무원(일반직) 정부포상 추천후보자 공개검증",
-"date": "2026-11-02",
-"url": "https://www.kmcc.go.kr/user.do;jsessionid=EYwangqdhKfTC5BYB5zxRRX1lFIy9yspRn95dcPZ.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69653"
-},
-{
-"title": "(방송미디어통신위원회 공고 제2026-284호)「2026 방송미디어통신위원회 방송대상」 정부시상 후보작 공개검증",
-"date": "2026-11-02",
-"url": "https://www.kmcc.go.kr/user.do;jsessionid=EYwangqdhKfTC5BYB5zxRRX1lFIy9yspRn95dcPZ.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69651"
-},
-{
-"title": "2026년 하반기 모범공무원(일반직) 정부포상 추천후보자 공개검증",
-"date": "2026-11-02",
-"url": "https://www.kmcc.go.kr/user.do;jsessionid=_AmXtWck7WRjK1fOV7NtjQKZCvgLaSqmAa-NVZBW.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69653"
-},
-{
-"title": "(방송미디어통신위원회 공고 제2026-284호)「2026 방송미디어통신위원회 방송대상」 정부시상 후보작 공개검증",
-"date": "2026-11-02",
-"url": "https://www.kmcc.go.kr/user.do;jsessionid=_AmXtWck7WRjK1fOV7NtjQKZCvgLaSqmAa-NVZBW.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69651"
-},
-{
-"title": "2026년 하반기 모범공무원(일반직) 정부포상 추천후보자 공개검증",
-"date": "2026-11-02",
-"url": "https://www.kmcc.go.kr/user.do;jsessionid=mz7SU-vmwUaAxIyqH-sNcK0TkvizHW2CqlLlmV_A.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69653"
-},
-{
-"title": "(방송미디어통신위원회 공고 제2026-284호)「2026 방송미디어통신위원회 방송대상」 정부시상 후보작 공개검증",
-"date": "2026-11-02",
-"url": "https://www.kmcc.go.kr/user.do;jsessionid=mz7SU-vmwUaAxIyqH-sNcK0TkvizHW2CqlLlmV_A.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69651"
-},
-{
-"title": "2026년 하반기 모범공무원(일반직) 정부포상 추천후보자 공개검증",
-"date": "2026-11-02",
-"url": "https://www.kmcc.go.kr/user.do;jsessionid=g6SVdD-rlvUe9dti8l7EplZYDhwZgkYVIg30KCcw.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69653"
 }
 ],
-"lastOk": "2026-11-28 07:51"
+"lastOk": "2026-11-29 07:39"
 },
 "cnn": {
 "label": "CNN",
 "items": [
+{
+"title": "CNN’s Sara Sidner describes scenes in LA airport during earthquake",
+"date": "2026-11-29",
+"url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYUlnaVd6X0VIV0dXRDNvVWY5RUJhU2pEN2FoUmtpUW5PdV9COHQyTW5leExSOGxZcDNMN0U1VDUxbUVBTHBuVGJfREdIUVpPbXdON3RXR2lQV3BQOWhnU0NKd1hadkpuUmljS3lyU3VlUnk1cHlSeXBxY1F5c0xDNjltZU9mMUxtZWZ4MmFyLTJud1Bfci1OZ3FEUXhETE0?oc=5",
+"summary": "CNN’s Sara Sidner describes scenes in LA airport during earthquake&nbsp;&nbsp;CNN"
+},
+{
+"title": "Trump highlights flooding to make case for golf course renovation",
+"date": "2026-11-29",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBTS3pHb3VnbnN6OHdZSWE2Y3pBbGZheXlaR00yOHJ1cTFTNGwxa3JLa3djU1g5OVdXVDVzNUE4VjdDTGVDc0oxdlQtcGVyb2Jld0tzTXBqeGpOUnFLWkVVMzIzckg0aXRwWV9aWjR1VjV0QVVMLWtDa3VuR1Y?oc=5",
+"summary": "Trump highlights flooding to make case for golf course renovation&nbsp;&nbsp;CNN"
+},
+{
+"title": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles",
+"date": "2026-11-29",
+"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mV29KbW5aSllVaVRfdm5Sa2tENWI3cFJVc2FsOWFqdmJwTncxX18zWnJBQkIwMDl1S2JhVmxIV0k5RXR4TjJueEp6ZnpCLVFqaUhEamI2YXpobG1IMnlzOW9MV0RzZw?oc=5",
+"summary": "Numerous aftershocks felt after preliminary 5.0 earthquake strikes off the coast near Los Angeles&nbsp;&nbsp;CNN"
+},
+{
+"title": "Running out of options, Israel’s Netanyahu offers power sharing deal to main rival Eisenkot",
+"date": "2026-11-29",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOOW9tNGx3QW03cmNvakZ3LU1XWHlMc2pJSnRrT2YwZkZQRXMxVjJKRGE1N19VTEpzRDlCaHRMNjlIb0VSaV9IRF9zUXB5dTdBRFIzTFZUMVdnRkhaZWplRXp1cGRpTjJJd3lmT2FCM0dYdG1HMHlJbzlGZ2dzaDNpYjVR?oc=5",
+"summary": "Running out of options, Israel’s Netanyahu offers power sharing deal to main rival Eisenkot&nbsp;&nbsp;CNN"
+},
+{
+"title": "Lakers star Luka Dončić shoved by fan, security intervenes following wristband toss",
+"date": "2026-11-29",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBmUGg2S2g4Z0pVLXNlSERYNWhYcVhzaVdUNmo3aUlIM0RpRGVzZXhjZm5FWDFEeTdxUm9Vb3pJMW5wY0loNTM5dEJ6QmpVMWVQZUZVYjM1MlVvNE5VMUFaZTA2alF2dnNBM0RZZExJejdqZw?oc=5",
+"summary": "Lakers star Luka Dončić shoved by fan, security intervenes following wristband toss&nbsp;&nbsp;CNN"
+},
+{
+"title": "JD Vance faces an uncomfortable new reality ahead of 2028",
+"date": "2026-11-29",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd3NzenkweDQ3NjFGMS1PbFA0cTlFcGJNZ3FQcFFhYjlsVmFGUFduczNKQkMtQ0lLOXJkakZLMC1YSDQ3RlV1a05vNlh1Y0VIcVlUMTNpX1ZzM25fMXVnVzlycllMRWlvTnIxNUNqNmhNdXBIWDV2cFRqUm80Zy1BVEpWVF9NTVFW?oc=5",
+"summary": "JD Vance faces an uncomfortable new reality ahead of 2028&nbsp;&nbsp;CNN"
+},
+{
+"title": "USC marching band benched for UCLA game after vandalism prank",
+"date": "2026-11-29",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11RFg3bEh0Vi1ZdnNPY0NxSF9aeDYtVXlaUEFYWVNOY2RhNjRmcTZ6b0hmbWVsbUplTkViOUYtU1ZhRHhaOWljTDJaQ2xKUTJiU1VwekFPMTRMY2dlOXV2a0Y0TkJWZWpidGh0bkJSR01vLTBreWRyTQ?oc=5",
+"summary": "USC marching band benched for UCLA game after vandalism prank&nbsp;&nbsp;CNN"
+},
 {
 "title": "In pictures: Thanksgiving week in America",
 "date": "2026-11-28",
@@ -1873,6 +1942,144 @@
 "date": "2026-11-28",
 "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRERFWHVPc1NnSUltVUZoZERjNzlwdEMxOC1ZVmlpLUN4dGFRUW9jcVg2SzFfbzZRNUV2NWUyRU5YME9YbnhpLVRkT05BTHE5UXNORnVJUFJLQ2IzM3RCT2J4dmZlenRqRGo1QUc3S3hCQWdHUE9BdFgxenNiYUNJNXh6cS0xWWxRR1c4dFV3?oc=5",
 "summary": "I use AirPods every day, and I recommend these 16 Black Friday AirPods deals&nbsp;&nbsp;CNN"
+},
+{
+"title": "Preliminary tests show no lead in water bodies near Iowa detonation",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObk95dlFpQUhjT2FQS1BoVVhwelJOaVkwVGFiUnhNQWVrLWhnMUQ5bDhoOTczdkVabXo5Y3VCTDJ3M0hSTV9uRzRMTHdvNEwzZjBTUnN4RWoyeXNUcHBVbU9tWjB6TnVkUDdwZWpsb01UUW45QV9sQjhMNXl2d3c5ZGpvQXZZaENEa3RuZy1mWUZXUHR1Y0ZETER1THNqMXUyM05UQw?oc=5",
+"summary": "Preliminary tests show no lead in water bodies near Iowa detonation&nbsp;&nbsp;CNN"
+},
+{
+"title": "MSF ‘outraged’ as two workers killed in Israeli strike on Gaza",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBPTW10OWRySDlzNlJkLTFFSS14cnJuM0tNZmlRU1FmQXRxazJEMzR2dUVoeVcwalhMVlVVeUg3MHlUZnNWZklNUmpFS1lTLWR0WE5rWnBpUE1kMlRQZG03M3dNeGNLekdZNEEzWUJ1c0NqRXJfbjZ1LQ?oc=5",
+"summary": "MSF ‘outraged’ as two workers killed in Israeli strike on Gaza&nbsp;&nbsp;CNN"
+},
+{
+"title": "How I left my mother’s paralyzing fears on a mountain",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNnRpTUF5OWxQVGhpMm1RakJDOXF3ZEJMUmgtNi1mNmtJSVE0UFJlSlctT0c5RjF4b3VMSWNiR3F6N20tMDhNMkt4SmFfa2x2REdraFlWcnI3aWtYTUxMSEo4Z2pjanVrTDZiTjMybE5kS1ZqVS0zOUNRdTFsWGFBdlZibjBOMFU?oc=5",
+"summary": "How I left my mother’s paralyzing fears on a mountain&nbsp;&nbsp;CNN"
+},
+{
+"title": "Rising prices hit Iranians as US pressure tightens",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdzAxWVBaWHJpS3pIVjZCMXh3d2ZCaEY2Sm4xLW9uckhzaExnS01NUmpCUTJoMnhJdmVUd3ByQkhBbk5McUtQTTMtbVh6WTR4TGVPYjRKNnFEMy1DajdpSFdzRnNlbG5GcFlpajhGSjAxUmNxRTdtdTllTk4xZTJlWTBHcnF6SlE?oc=5",
+"summary": "Rising prices hit Iranians as US pressure tightens&nbsp;&nbsp;CNN"
+},
+{
+"title": "What voters who backed Democrats want from the next Congress, according to the data",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkdPZ0V6cC05Z1czNlEyMHE1SkJ4cFpVb2pEaGdnMXk2NkJ2SUpvcFNQSWRpeGV6eDVlWmpoREpnU2RuN1dzTEF2cVJaZ2YxcEhLei1Rb096RVRaNlNFQUZUajdwZHFGTU51Mm15NjZ0WmNhejdVSGcxZVI2cDd1ZGxSdEtUM3FjOF85d2xR?oc=5",
+"summary": "What voters who backed Democrats want from the next Congress, according to the data&nbsp;&nbsp;CNN"
+},
+{
+"title": "Childcare is ‘like a second mortgage’: 28-year-old still worries about affordability despite good financial news",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdE4tLWpNaFA0QTZtVXphb3F4aDc5cHFJOGxFZUV1M2dmZ01NbVdTWjMzYlJ6UjFXWURCa0ItZGI3QUx2emJjQlg1QkE0emJzcUZVbDNnakxCZzA3MzJDNXdUU0pHSHFWaUF6MlA0WEJqOE8ycnEzMU9qa1dZWHRQSHRSRzNuNlBrUEpScHFUVEhsaDZGMDloYg?oc=5",
+"summary": "Childcare is ‘like a second mortgage’: 28-year-old still worries about affordability despite good financial news&nbsp;&nbsp;CNN"
+},
+{
+"title": "Afghanistan school blast kills 10 students, injures more than 110",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAtc2pZVUk0aEpncU1ybDhuZTIxUF9ESjhQWWhnTmllQlRsMUw2NkpVb2dudG5UTEl6VklLLVN2YjNoMm92cFM5Sk9ISkxnc2xxOUNSRmdBU2dSZzJ1eFVDSENoclViaG5ONXZhMzBrTW1nX010X05B?oc=5",
+"summary": "Afghanistan school blast kills 10 students, injures more than 110&nbsp;&nbsp;CNN"
+},
+{
+"title": "The number of US airlines continues to shrink. That’s bad news for passengers",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE84Q09YU09wUmI3a0FwdnNqSUVhRjJxdzkzcjhjVFBMeFJLQTZDTHRiTTJOVVU3ckNhYkNMc1ZFeW1nYnY2aTk5VFlUOFhxWGYza1IzdU81dkNMdjBwc3ZibGNFNC15bEMySHhWM2VhLTNFdmY5czRfc1haS1Y?oc=5",
+"summary": "The number of US airlines continues to shrink. That’s bad news for passengers&nbsp;&nbsp;CNN"
+},
+{
+"title": "How should you manage your nest egg close to retirement? An expert weighs in",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQa3FpYVZtSW9iT3pzSFN1clRDczVnLXowd0JTSFFMRXhjaEFBYTVJR3RmWk5QZkNiOFBENVpiWU9ibGRHQ1RleUNfV0tHRG9HVVVkTmVoTlNhOW5ZS05qMGZqMEpZdWlVZDlMVXl4NHRlTW9BeTRjYUZCNVYyTTRTakYxdw?oc=5",
+"summary": "How should you manage your nest egg close to retirement? An expert weighs in&nbsp;&nbsp;CNN"
+},
+{
+"title": "Afghanistan school blast kills 10 students, injures more than 110",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE85cjY4b0RlRDFadnZ1cW9Ld1VqWkprUEVDNjZwZFpoMFg5bmQ0aXF3cDBmb3lNQk5ZeGNHakdzblJHaTlZY29aaHlRTHQwZlp3UXhMWVBrQTFUTC0zTmlLUVNxbWZ5SkdfS2RXZXNZclhSQQ?oc=5",
+"summary": "Afghanistan school blast kills 10 students, injures more than 110&nbsp;&nbsp;CNN"
+},
+{
+"title": "Preliminary tests show no lead in water bodies near Iowa detonation, EPA says",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBhWlIzS21RN05PWUV2Ml82MmRhVktsTGplT2x0ZzNDejNtS2d3MjVfMXVzMUM1QUREWU1aRUk3UVNTdWl4Zk5oN1B5MHZsS1ZUem9ZakctSU9FdWc0LWlFLXROenEwSC1pZXZ6b2xyb1l1ZUt3bDhubFVNNA?oc=5",
+"summary": "Preliminary tests show no lead in water bodies near Iowa detonation, EPA says&nbsp;&nbsp;CNN"
+},
+{
+"title": "Argentina loses bid to halt UK-backed oil exploration near contested Falkland Islands",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeUxHRWdGMnJBM0JfVUpzOUpLbXRySGR6TUN0LVpMLWRBOUpLZlhQZ09yNEVtNDJ5bWpoeG9fUTh6dVk5cjJNTjYtUm14eGpPNkRxeGtBZTZNTGo0WE5FZ0xzQ3JuSXVsb19fWkMwck5KQ3ZWeXVTSHhER2FDRzJ6S0gwSDctTzQ3X0UyWGQ1TXpib3c?oc=5",
+"summary": "Argentina loses bid to halt UK-backed oil exploration near contested Falkland Islands&nbsp;&nbsp;CNN"
+},
+{
+"title": "Claw machines in Japan aren’t just for fun and games",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdFBoTnRxU3N3RVR4alJBMUJza1piSjB0dnVjeFlGWmRjNWdMdHFNS2FQMFlBUWpxbWp0bUtnaUNOZHFEMExOT3ROc2tFWkI2Q0xwNVRZVmx1LUFQNHM2RG03QXlsNWg1VGVGMGZoMHdwcExZcHlXbTYzZkZvM05ZdUZ3SE5LVkFTOVdYcEVMeVRMdTVZanp4cGRCZ00wNWE0LV9oNC1JTE9sYkVtd0k4dXFzT2tRZjU5dGFOR1Y2cHNkQ3M?oc=5",
+"summary": "Claw machines in Japan aren’t just for fun and games&nbsp;&nbsp;CNN"
+},
+{
+"title": "After the flood, Nepal feared a visitor drought. Turns out the pull of the mountains is stronger than the fear of their fury",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY1hOLWdyTnFoQWZpMU5aUUZtZ3dXbFM4M2UycnlRdVNUN1p4VGhUa0Q4WGU0X3g2a2ZULUFyMUQ2d240LVptMGtJdVdVbEpZVG0wZEU2RGFacldGU1VvSXpqNk1QM1EtWnFablJ6RUo3bjAybWhJNlotTS1ZZDNEZzZsVDhnbDdURFE?oc=5",
+"summary": "After the flood, Nepal feared a visitor drought. Turns out the pull of the mountains is stronger than the fear of their fury&nbsp;&nbsp;CNN"
+},
+{
+"title": "Federal regulators shut $6 billion Indiana lender in biggest bank failure in over two years",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtQmRaX204N3I5S2FqZjVhd19CYzBRV0h1dVZLM2JuQVBtMkg5Y04yU3B5am5vZ21oYmMxYzZPVEdsVHFRZFptbUUzTHUtNTdTRE5ITlRGWTdZT2FwejJtZ0dPTTMzS3VORzliR3pTNWtZM1E?oc=5",
+"summary": "Federal regulators shut $6 billion Indiana lender in biggest bank failure in over two years&nbsp;&nbsp;CNN"
+},
+{
+"title": "WWE star Bronson Reed dies at 38 due to ‘medical complications’",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jemJmeHJ4V2VVSk82Qmc4MU5iOGJwcUstSWNjZG9hMFphXzNCSUxjSjgzTWdMTnRwVk8yTE5sQjV1VUJRLU1xVnlMb0pJMnB0MzRCSmlYbGpvaTZnR2NzVXliN2lmVVFvMmc?oc=5",
+"summary": "WWE star Bronson Reed dies at 38 due to ‘medical complications’&nbsp;&nbsp;CNN"
+},
+{
+"title": "American Airlines jet clips another plane’s wing at DCA",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPYy03ZHRqbjhpOE5FYjNMclJRbnJ1Ty1mTVR4SGxwOVdtQ0diMk1tNG44MnFrLUFqLUdZRUVqSkpWbUU5UlVzQzFIMUhWNFM1WGRRalEtdEZjZWVqWXBaRzFtcHc4V2hTZkQteTRoMXktY2RwaTI1Mk12TTJwVHhNTUdCenE1STZzZWg0ZTJmTmxha09wdVR2T3NR?oc=5",
+"summary": "American Airlines jet clips another plane’s wing at DCA&nbsp;&nbsp;CNN"
+},
+{
+"title": "American Airlines jets clip wings at Washington DC area airport",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRmVqNDJVQ1luUEdhamNaZnFrUU5sdzhEMEV2WXNQakE3eFVER2tLTXBhZ2tTbjY1bVIwQWZ4VHR2TTZDalVnY3RXRlp3ZGZaT094OUZxdDNNV0dBZjY2MmJaT0xueHRWNTEzYlJ6RUtuUU5QdXktUHlvZ3NVVk5GNWo5bENucl9XVWc?oc=5",
+"summary": "American Airlines jets clip wings at Washington DC area airport&nbsp;&nbsp;CNN"
+},
+{
+"title": "Trump says he will ‘veto, veto, veto’ hours after pledging bipartisanship",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWkU2aWROcmxoSlVZNVJMSXpLSU9rZ3V0MnNrdmt6SWd6QThpSGJqcUJMQVFhM0FpbFJydUVGX1pkVGkwRTQwaHVzMTFBcFJaSzRESWJkN1JVQTNFekh4OU53dXhPbjV2MVZXRmktODFPdTd1bFZHVHIyWkpwaTRmbzVZT3E4Q25xUkxiX21IRlMtQ0FUalZibFUwYU1iSG5GU1pfUUE3QU1DOG5DZmtmdExkbC1ZR1VT?oc=5",
+"summary": "Trump says he will ‘veto, veto, veto’ hours after pledging bipartisanship&nbsp;&nbsp;CNN"
+},
+{
+"title": "They came to New York City to perform in the parade. Mother Nature gave them new marching orders instead",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JejA4ZGhqYXg4RnM4WE5tMXB3elVpdmxMSTV0Sl94NmhTUUNBdGlUbTVlZHQtVV9jdUFicE5mNDE5OExsWUFib3BMYTNmRWRKRUdLS2JVZ214a0lFM1otcFpHNF80dzBnTGRnc3ZnV05xWDVUZVJDUW1Ob0dLSFk?oc=5",
+"summary": "They came to New York City to perform in the parade. Mother Nature gave them new marching orders instead&nbsp;&nbsp;CNN"
+},
+{
+"title": "Chinese intelligence recruitment growing more sophisticated, CIA expert says",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZkh6eTBBZnA2bzNwOEJwZ3JtTDNwNzlYdUp6Y2tPVDVlcmxQelFUMkVmU1R0ckpHV24wNkNjZTM1SUhjSlgtQ2NmZ3BSSWRDb25wN3dabWdid0NrMVZGQmUtZVplRGZ0djljUnNUYUxSdEtyQ1ROV1ZqZGZRcXFocEhHb2I3YjZUV29iaGdtYkU3ekpMRERCM1ltZDRHQ2Jj?oc=5",
+"summary": "Chinese intelligence recruitment growing more sophisticated, CIA expert says&nbsp;&nbsp;CNN"
+},
+{
+"title": "Meet Rocker, the history-making winner of the National Dog Show",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9WSHpCaUpESEZjcUtoSkdpN01YandEakwzMm1zbExDaTItbUVwb0trTlVOZUR5MTl1a2JwY0gtWTJ6Z2dYcm9qMjhkR1lXTFJQVmRaMDliX1RseDJMNDFzSTZrcDJvSUFCZnhJck5PUFJjQU0wbkh3WjA2NA?oc=5",
+"summary": "Meet Rocker, the history-making winner of the National Dog Show&nbsp;&nbsp;CNN"
+},
+{
+"title": "Marching band raises $350k to stay in NYC for postponed Macy’s parade",
+"date": "2026-11-28",
+"url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbC1qREJUQ3RURFFvRnJVZ2ZzZThCWWJTWDE0UjI1U0hOOUctNlphSlRETlMwZWpTS3ZJLU5pREpvd2puSHVBX090Sm95SmFPQ2VOUjJJNDR0NzFUSEZBZE9NcVY1aEw0djV6OUhlNUk2ZHRGUElId2xuSklJNkpZVjdEalJGTFNqZjU5allrYWEwYmhGX2dPaUJfZDctYzdoWEZUWUN1bWc2OVBycG1pRElVTUhYX21neGdR?oc=5",
+"summary": "Marching band raises $350k to stay in NYC for postponed Macy’s parade&nbsp;&nbsp;CNN"
 },
 {
 "title": "European Central Bank set to appoint its first Spanish leader",
@@ -2503,193 +2710,31 @@
 "date": "2026-11-24",
 "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaDFzZVNFam9wd3pHMzZ6LVpPNHFObThlRVVyYm1Jbmo3N1dTdFpfWDdqZXpHb3g1VGxtMVJOM243MEpqZXA2U0ZLX3BHc1ZSZ2tTeVU1bmdfVzkwS2p0UVRpcW1pRlBOR2JrbTd4aUxSbzdJU1JNVGMyVHlCYkh0Vw?oc=5",
 "summary": "Walking habits that could improve your blood sugar&nbsp;&nbsp;CNN"
-},
-{
-"title": "Army details plan to contain lead dust ahead of Wednesday detonation in Iowa",
-"date": "2026-11-24",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45Q1ZxWFEyalVrcmJ2NWFZQzczd0h3M3NTbGwyZmtoaC00UUZZU1pqX253QmMwV3NRM09IR1NhbEp4UjdMQ21WUk0tQWNWTl9pem9mc1lxVS1EMjJWdjFMNHR2XzE1MjNJbHVr?oc=5",
-"summary": "Army details plan to contain lead dust ahead of Wednesday detonation in Iowa&nbsp;&nbsp;CNN"
-},
-{
-"title": "AI’s most powerful CEO is back. But how long will the market confidence last?",
-"date": "2026-11-24",
-"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUUFaYkFiUTRGUjRJbkRka3NJSER0YWNBMTNXLURmUG9XRF9iVjkxdGFMRnNaQ2VBWEZCdklZaWVRS01rQndfdlNmcmdhRkpTaTRCcjVhZGdseGZYa0N2YnZ1Nl9vc0FydWZsQnBueHFUNHZRT081V3pMWDJQQU9VczBRdmY?oc=5",
-"summary": "AI’s most powerful CEO is back. But how long will the market confidence last?&nbsp;&nbsp;CNN"
-},
-{
-"title": "Turkey, cranberries and sweet potatoes are all more expensive this Thanksgiving",
-"date": "2026-11-24",
-"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMDBkemJReUYxY25LODdoWm1KUzQzZXA1RlFzbWpuZm8weE5fcWZxX2I3TWZ4Yk1mV0NaMHZNX0tnZThsay1FZ0YxM0NwcVItMlRSVU40ZUp5UkF4SDdmbk9uOWZqTnd4ekxwMm5NODVLN092R0diTWJuSm41aEFoRGViakdfczA?oc=5",
-"summary": "Turkey, cranberries and sweet potatoes are all more expensive this Thanksgiving&nbsp;&nbsp;CNN"
-},
-{
-"title": "Sen. Chris Van Hollen’s anti-establishment ruse",
-"date": "2026-11-24",
-"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE91MVNhcVZkZUNRY09lOVpMWWhWM0VaYlViMFJxblh5bVVJWF9VRU05TTZZQ2NEbUVHcTIyNnU2Sk1leW8tMlplalhKRzJaYjNGOEFoUjlZSklpX0xrZWZSQjdvUXJoeFNVaG8xcHhFXzE2YVVlNXZ5VkNRSU16Zw?oc=5",
-"summary": "Sen. Chris Van Hollen’s anti-establishment ruse&nbsp;&nbsp;CNN"
-},
-{
-"title": "The internet had a field day with Jensen Huang’s return | CNN Business",
-"date": "2026-11-24",
-"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNanhBamdYVC00dGdSRHg2ZWhYcEhsa3V2MkkxZjFJX1NITmVKMUowSkxyZHFXWnoxM0FzOWdRRWl0OEdaaHprV1gzOGJFUDNwWjYyNldUQUc4WG5jMUZzNHNfaFc2ZGRZMDI0NGtJSGs3a2NCcVJlV0ZBSnY0eGYxeUk3X29scGRxWks2SlVYVFZzblJmNmxIZnk4ZXRUa3lyX0djaEV3M013NHZXX0xFR281TzA1dEk?oc=5",
-"summary": "The internet had a field day with Jensen Huang’s return | CNN Business&nbsp;&nbsp;CNN"
-},
-{
-"title": "Pope Francis battled visions of the devil during a two-year spiritual crisis, diaries reveal",
-"date": "2026-11-24",
-"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQUI5Q3BMTmVrb2xXOGJ6ek8yU3BWdHhWNkZBQXJnNjNOSW1yZ3AzdC1oUzhpeUllUTVzeU0wNkc2UkVDR0o4VHhKcWUxeVR6YnFaWGVDZVViczh6ZFprRkZmOC1ER0hCaENyUDhkRlNzVUFJdWN2UzRNRzdKSldZY3A5dw?oc=5",
-"summary": "Pope Francis battled visions of the devil during a two-year spiritual crisis, diaries reveal&nbsp;&nbsp;CNN"
-},
-{
-"title": "Pope Francis battled visions of the devil during a two-year spiritual crisis, diaries reveal",
-"date": "2026-11-24",
-"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSFhwTmVOSUhFaHZ6MWFIcG9TbVJqZHVPY01FT1YySTFzdFU4VFU2djJRWXU1SGxEekhhSTZjN3BjekpVZERmaVpHZnFkVjNaYVU3OG1oc3pVZ3NSMks1NlF3WWFmcTlXNTZNTHlTTEY3YXNlaG9XRU1oNG83UUtrQUYxdklNTmta?oc=5",
-"summary": "Pope Francis battled visions of the devil during a two-year spiritual crisis, diaries reveal&nbsp;&nbsp;CNN"
-},
-{
-"title": "China sentences official to death for passing state secrets to foreign spy",
-"date": "2026-11-24",
-"url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTHR0aDZZX1djSUdCWXdjWVJEZnRRcjhwSWtjQ2xjelZocGIxOXdmb0dKUWhmWUtpSzk0Yy1IaDhKT1Ztb1ZQUXcxcWJuMTdRSTBnQlk5SUU3cGgxUGw1WGp2OGlUUXJvYVAteklDUWo3akRKM0FEcFo2YklLbW8wQkhTMV94aXdndjAyME91VlI3VTE3RFhxelBGVjR1LWZQU1hmX3pJZEFYMm9rTFhqaHIyWVp2U3NUSXNYRA?oc=5",
-"summary": "China sentences official to death for passing state secrets to foreign spy&nbsp;&nbsp;CNN"
-},
-{
-"title": "Trump’s stunning show of raw power and what it means",
-"date": "2026-11-24",
-"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRl9MbEFQZGVGWDJwVk9iMHFMQmQwRThLeHJaMUxLWWhYTVFaUGFWZzZzSkw4XzNxY2xPd2czejRwcVRHdUJFUm1tckxaZ3Z0QzFvc2d2NFBpZi1MbnY0LU1janlNSzZYM3M4eU42a3JCUThuVENNNFphdGNqNk5hT2Zn?oc=5",
-"summary": "Trump’s stunning show of raw power and what it means&nbsp;&nbsp;CNN"
-},
-{
-"title": "3 killed and 1 wounded in shooting at Ohio baby shower, police say; 1 man in custody",
-"date": "2026-11-23",
-"url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2SmVrN25Ld3U3LXVQM2xwR2ZyaV9SalpVTUZ6bDV0bGFheEVEelZXUzAweXEzSkdvYkliWjNkMEhkLVozU2Zfbzg3OUdUM01aRjFLSEhnMkd2OVdOT3I4TFZXTzZMWkRaMlhN?oc=5",
-"summary": "3 killed and 1 wounded in shooting at Ohio baby shower, police say; 1 man in custody&nbsp;&nbsp;CNN"
-},
-{
-"title": "Everything just changed for potential 2028 candidates",
-"date": "2026-11-23",
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEeUxtTXRuME1xZGZvcEw3RHR5LWhUWEdZWG1BSHdmYmI0bjlYMnFEd1pNLU5RTkU2cGduLTVmT0c2Wlh3TExzYWZyUDFIT1g2WFVYa3RVUVhUbkNiMXk1Zjc3eHBvRGlTUF9jUlZNRzlaTlVvZmdidnNJSld4Yzg?oc=5",
-"summary": "Everything just changed for potential 2028 candidates&nbsp;&nbsp;CNN"
-},
-{
-"title": "Intel Chief confirms China got access to US advanced AI chips",
-"date": "2026-11-23",
-"url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNTVPbGVLM3lXWERwcThxRUxieDdKck1UQXdpREVJVkpoam5MaDNFVWd2ejZ3ZFFwZkFtSjU0bnFMQ3BCLTF1SXdIWGR0dHR2c3ZYdTVTamdoZ3RLZUtRZ3JUV29MYkgxa1YxdjFobWt5Q2FBY1BRZ1ZHckxoY0s4Qi1ibkZiYmJzbk1HS2lOYzM5SHZacVpwcXQ3UFR4M094TGxFT1RXSTFvejQ?oc=5",
-"summary": "Intel Chief confirms China got access to US advanced AI chips&nbsp;&nbsp;CNN"
-},
-{
-"title": "He tried to merge on the George Washington Bridge. A minute later, he was fatally shot.",
-"date": "2026-11-23",
-"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83N3diZ05tTFJQbUo1TVIxM0VDSDd5Yml0TV9ldHRvSmZjQ21YSExtaklaRlVod2dOd01nVFBrUjBUMHhpdDQ3d3VBN2VLS3V5eG11YzQtcm9Uc3Q2a19sRFB6RWRraS1uNFRBWnl2WW90WkwwM2xqbUxOalUyUQ?oc=5",
-"summary": "He tried to merge on the George Washington Bridge. A minute later, he was fatally shot.&nbsp;&nbsp;CNN"
-},
-{
-"title": "Delta Air Lines says system issue that delayed flights nationwide has been resolved",
-"date": "2026-11-23",
-"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBia1lORnFBYlkxMVNaMGx4TW5CLTFGM3pjMHJhWlpIUWk3Q2NGRmpmMVNTTU1tcmxRTWVtUjE4VXVudGJIM0dOUC1VTm9PY2NrTkNIMDFMMDFCX1U2cHg2cTUtSHo4aDU3OXlVV21R?oc=5",
-"summary": "Delta Air Lines says system issue that delayed flights nationwide has been resolved&nbsp;&nbsp;CNN"
-},
-{
-"title": "Clayton: More outages are likely as US digital system are upgraded",
-"date": "2026-11-23",
-"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUG5XMktmMWxvd2loZmpMcHItOFphQ0k5LVhvdFhHeWtwc3VXTUxKdklZblZJLV9rcVdEdkRHdGV1bUVhOWZlSU9WUzNNaFo2OEtlSVhfWHhKVkUxVlZTUWE3akFyODgxVkZfSkU4NWN0R19FZEI3cWZOQXBwcnZVTllBSi1vaE9fWHBuak13OE5VVjRRcXdYNHZtMm42V0JnUk42MjhOd29UVk4zT0tGaA?oc=5",
-"summary": "Clayton: More outages are likely as US digital system are upgraded&nbsp;&nbsp;CNN"
-},
-{
-"title": "Iranian attacks in the Strait of Hormuz are at the highest levels since the conflict began",
-"date": "2026-11-23",
-"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPazIzNmZVck5Udmx0UjFsVV9LQjJsSDhlUm95QjhZalplRUNIa1QyNXh0Z0lPYXVEblBmOWpWN3p3b0pXWXhyZko4cmlzSl92b19UbjNqS3NZUHJwWFZiZnZiRWJHSTVKMjBkNGFmdWJWcGpBcEJfSzROU0VjZHEyVXdOWWFkb2gxN1FaZ0N3?oc=5",
-"summary": "Iranian attacks in the Strait of Hormuz are at the highest levels since the conflict began&nbsp;&nbsp;CNN"
-},
-{
-"title": "Russian vessel docked in Libya hit in suspected drone attack, authorities say",
-"date": "2026-11-23",
-"url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOamhUZkJwenh5LXdfUnM3WDZZZTNMak93ZWhPTzNUXzBoQlhJMlNXdUdWemVYdFRHVGxCVE8wNEZlT1czaElmQ2JuZ05JV1VfNVVsZzZEMFNpcEc0MEk2YUY2UTByeFRxWTZUWFh0UEt5WlA5WE1SZzIzLWVjUGszQWZIcDhPSkRrUlBsUzRJMA?oc=5",
-"summary": "Russian vessel docked in Libya hit in suspected drone attack, authorities say&nbsp;&nbsp;CNN"
-},
-{
-"title": "Video shows agents restrain two people on the ground at Seattle airport",
-"date": "2026-11-23",
-"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObFZESWN1dVcxanFWOEhZTkQ1MUdOVHdNdVNBbkxpR0V6NHF6U3VQM2hiSGdZWmJHTTdINGI5UTdFWU5IeHEzTXFxVlBkQ2VjMXNUcTgtX2NYamMyei1sT181eWctZEZYSHVPM0ZMdlgzdFJTNkM3dGRkNVl5X1dPS09VbE1HaVB0S3ZtRW56enpkWFhKTGx4YnVaYU9kTDd3QU12dnBVdnF2REtiMlJXZQ?oc=5",
-"summary": "Video shows agents restrain two people on the ground at Seattle airport&nbsp;&nbsp;CNN"
-},
-{
-"title": "Tom Jackson, former Broncos star and Hall of Fame broadcaster at ESPN, dies at 75",
-"date": "2026-11-23",
-"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1BenVDUnVXcmFnZW5ybUc0U1RXakc3RW1QVkFkai1CZWdVTXhNa3RjY3NhZEd0U0FwbnpzbTdSOFg3WGRxeVIweWVVbE05RlpGdTVpZElrS0lqeGpwaVhOWW1adDlfdGF4MUJjc2FHV2JnTjFV?oc=5",
-"summary": "Tom Jackson, former Broncos star and Hall of Fame broadcaster at ESPN, dies at 75&nbsp;&nbsp;CNN"
-},
-{
-"title": "Raskin 2028? Congressman says would run if Democratic party wants him to",
-"date": "2026-11-23",
-"url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPV1JNSzFxTFI1ZHpFaVV1SVRyaDZ0LVJPZ19HekNRR2VXU2pOS0J0SDVnYkZHaTNoNk1mSTFrSXF0VC12ZWQtN19Ic1lYanNZcUJHanUzeWdNckdUZ0JpWWNvSi16S3ItZ1JNZ0dPbVhONUF3YVgtYjRvQU5Ea05XZlJiRnZBbFJ3eFl6VmJ0RnpEd1hfRFNJZUYwTDBBVkdGZC1TMmJFM2puRUJEckVUdHRuUVlRb1FTeWdzbXhQUzlJQQ?oc=5",
-"summary": "Raskin 2028? Congressman says would run if Democratic party wants him to&nbsp;&nbsp;CNN"
-},
-{
-"title": "From automation to autonomy: Putting trust at the heart of industrial AI",
-"date": "2026-11-23",
-"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBTdjZqUmstZTViM1hzZjlic1BRbzV1dmpmV2M5QURVQXkxTUdFMEpXRFQxeHkzcWZnVjNCeDhZam5IbTh2ekFlVUZCbGJHN0toWmVzcFNhdWU5TlhrdXdlWUU5RGVmNThrMzllenNudWRHTVQ5cjdjQg?oc=5",
-"summary": "From automation to autonomy: Putting trust at the heart of industrial AI&nbsp;&nbsp;CNN"
-},
-{
-"title": "A daughter cracked open by grief",
-"date": "2026-11-23",
-"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPb1lydkRuNWVYVXRhZWhaRVFMaEFfVDl0dGVaemNKV3M1MDJTMEJLTmQ1VFU5OV8tMDc4enhsVndqQVRxOGQwMW1VTTYwVlJfWTNpXzBqRzQ2VGcwcnY1QkhMeUFZcWc2bTc2bUFmWVlFdkpEa242ZkxUaWVqTTJxM2Rwb0d6QjdX?oc=5",
-"summary": "A daughter cracked open by grief&nbsp;&nbsp;CNN"
-},
-{
-"title": "Flanagan: ICE detention at Seattle Airport 'is reminiscent of what we experienced in Minnesota'",
-"date": "2026-11-23",
-"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUW1yM1p2TXFwSC1ONzJvYkNJRDNwRmY5cU1kSzFyVEI1NzlfREJnSUM4UVFfNGt2ck5ZSkhyMWlscTFkazFvN0pxcDU5UFlJQXliQktnOGp6aHhNVGxWRll2eGJUZHoxQi13OXhKLXJLZ0N2ZGVGajRtQUcxY0JhakNWd0xzUW1XMy1uYjZyNk8xTkliMzNkbERwek1Sd3VyZk11T0liUUx4Um42QkJnUzVlSHVLZw?oc=5",
-"summary": "Flanagan: ICE detention at Seattle Airport 'is reminiscent of what we experienced in Minnesota'&nbsp;&nbsp;CNN"
-},
-{
-"title": "Nvidia board reinstates Jensen Huang as CEO",
-"date": "2026-11-23",
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RYkpjcTlvbkpUMlo3N0h1VVFQdVZKbXBtbmpwZ0JxS0NiaGZLVWNiTzFuLVRSdXpCOWphQVhWVEtPYTllS2tGOVl5S1JxMW01dmU2anRxRi1DZDNpLXJtckVLVGhPZnJpSGdzenpLVmprTFFxeEtEUy16SnZjUEk?oc=5",
-"summary": "Nvidia board reinstates Jensen Huang as CEO&nbsp;&nbsp;CNN"
-},
-{
-"title": "Tyson Fury reveals schizophrenia diagnosis",
-"date": "2026-11-23",
-"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwM1B1bHFqZm4xQ194dlhOMXNwcXljX3NqS01VNWkyQ3dwdjdpWDVtUWM1ZnlzcG9ORkRKTEZwdG16WXR2UXRZLXBoTGRkdUE0QkFWUFVtZFJXc0xObklaMzVXSkJnMVlvVVRrZy1aUHpzX1hXY21oLUVyMA?oc=5",
-"summary": "Tyson Fury reveals schizophrenia diagnosis&nbsp;&nbsp;CNN"
-},
-{
-"title": "Israeli bombardment has left Gaza a ‘toxic wasteland’ for decades to come, report says",
-"date": "2026-11-23",
-"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTjdScTlzLXZWS0Q1dEdTY21EcE1MV21BZjhLMkJyZ2lKbElwZFNlTF80UTFHb2JoR2NpeUN1Wk83cGNHcW9iY0UwVDQ4eFdHdTItLW5hdmhxODRxbHZtMV9oNENOSndKc1hFS3MwTUh2M3d0YkJEUmJ6X0NkWkxOSnpmX3MtLUhIU0RncjNyX3A?oc=5",
-"summary": "Israeli bombardment has left Gaza a ‘toxic wasteland’ for decades to come, report says&nbsp;&nbsp;CNN"
-},
-{
-"title": "Trump pauses Army’s plan to blow up explosive chemicals in Iowa",
-"date": "2026-11-23",
-"url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVNnp2MzhFMUp4MGhZTktXaFFvUnJmSTFwOUJBNmZkWXY1N0VFVmdSODdQTTdFbUZib09XcnVlMHhOdlYzbFA0OFJnYzN1MU9pSXRpeER1NkRNRDNLWTRZdUh2SVYyNnI1VTNNSDhsQk9hWjA?oc=5",
-"summary": "Trump pauses Army’s plan to blow up explosive chemicals in Iowa&nbsp;&nbsp;CNN"
-},
-{
-"title": "The Ukraine-Russia war is seeping out across Europe and there are two reasons it will get worse",
-"date": "2026-11-23",
-"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNTXIzTEt6SnNNSmRBWHdaUTBTSDRKRDhBdk5vTTBmSl9Rc0RWYnJFNkZIWTRNVEJVNjZxa2xPWTNPdTJqeGlpTDdRV21XbDI2S2NvLUJNQmdNS2dDUDZWaG1USWtqaW5wb0doUzNNSVg1enJhMl9CdUlPZjAwQ3BMdklmeWIxaTFoNG1j?oc=5",
-"summary": "The Ukraine-Russia war is seeping out across Europe and there are two reasons it will get worse&nbsp;&nbsp;CNN"
-},
-{
-"title": "Nvidia shares soar more than 30% after Huang reinstated as CEO",
-"date": "2026-11-23",
-"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE55SjFMdklaSk1tSmJJeFlFQ21MX1k0SFVfVXhCVk5hOEl0MzBFSW5JOV84RnVaMkxGNDBLYTBuV0tKRU05S3d0ckhCdE9nZ2M2NTgzMDVEUHpRN3lyUFBUajFCQVdIbXhXcUtEb1FB?oc=5",
-"summary": "Nvidia shares soar more than 30% after Huang reinstated as CEO&nbsp;&nbsp;CNN"
-},
-{
-"title": "Delta glitch, looming storms threaten travel chaos over holiday week",
-"date": "2026-11-23",
-"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQemt5c3FjbnJsU045YW04eENWLUFoWWwyNHBLMDBPUkQ5ejUzanQyakg5WlZ3WkViVGg0YmJQSXh6cjZiZTNjeGI3NUlZRlAtZVNESGR1NFREUmtyMGVQNVJ5ampXcERibFdKNWw3aHptXzMwUDBra2p6MG5iWE1PYnRnVmo3clBmUXhKdDRTdTltQ29IMGlOYUhrZmtkeGtXQmxfbk55QmpUQ1NQdG9wZQ?oc=5",
-"summary": "Delta glitch, looming storms threaten travel chaos over holiday week&nbsp;&nbsp;CNN"
 }
 ],
-"lastOk": "2026-11-28 07:51"
+"lastOk": "2026-11-29 07:39"
 },
 "bbc": {
 "label": "BBC",
 "items": [
+{
+"title": "Argentina's bid to stop Falklands oil drilling rejected",
+"date": "2026-11-29",
+"url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss",
+"summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty."
+},
+{
+"title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+"date": "2026-11-29",
+"url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+"summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days."
+},
+{
+"title": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+"date": "2026-11-29",
+"url": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+"summary": "While many people find a diagnosis for ADHD or autism affirming, a government-funded clinic in Sweden is re-assessing people who feel it does not reflect them."
+},
 {
 "title": "Spanish PM and rivals rally supporters in final pitch for votes",
 "date": "2026-11-28",
@@ -2749,6 +2794,72 @@
 "date": "2026-11-28",
 "url": "https://www.bbc.co.uk/news/videos/ckvg20y511p4o?at_medium=RSS&at_campaign=rss",
 "summary": "Hundreds of thousands of people were without power after severe weather hit both coasts of the United States during the Thanksgiving holiday."
+},
+{
+"title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+"date": "2026-11-28",
+"url": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+"summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization."
+},
+{
+"title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+"date": "2026-11-28",
+"url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+"summary": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee."
+},
+{
+"title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
+"date": "2026-11-28",
+"url": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
+"summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby."
+},
+{
+"title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+"date": "2026-11-28",
+"url": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
+"summary": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter."
+},
+{
+"title": "Eight killed in Peruvian military helicopter crash",
+"date": "2026-11-28",
+"url": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss",
+"summary": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking."
+},
+{
+"title": "'Poison seller' Kenneth Law apologises in court to the families of his victims",
+"date": "2026-11-28",
+"url": "https://www.bbc.co.uk/news/articles/cmx2898wq2qjo?at_medium=RSS&at_campaign=rss",
+"summary": "The Canadian man, who pleaded guilty to 14 counts of aiding and abetting suicide earlier this year, said he was remorseful for his actions."
+},
+{
+"title": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
+"date": "2026-11-28",
+"url": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
+"summary": "The headquarters of Halk TV were raided last month, the latest in a series of crackdowns on news sources deemed critical of the government."
+},
+{
+"title": "Two American Airlines planes clip wings before takeoff at Reagan airport",
+"date": "2026-11-28",
+"url": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo?at_medium=RSS&at_campaign=rss",
+"summary": "No injuries were reported, and the FAA plans to investigate the incident, which occurred during taxiing."
+},
+{
+"title": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
+"date": "2026-11-28",
+"url": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
+"summary": "China's immense clout now also has the flex of soft power. Critics and dissidents say their voices are being drowned out."
+},
+{
+"title": "The Indian 'Tamasha queen' whose fans paid for a show that never happened",
+"date": "2026-11-28",
+"url": "https://www.bbc.co.uk/news/articles/cj20q9pw0116o?at_medium=RSS&at_campaign=rss",
+"summary": "A new Bollywood flim spotlights the remarkable life of dancer and singer Vithabhai Narayangaonkar."
+},
+{
+"title": "Nigeria's acting legend who was loved across Africa and beyond",
+"date": "2026-11-28",
+"url": "https://www.bbc.co.uk/news/articles/cm3vg3lkrk03o?at_medium=RSS&at_campaign=rss",
+"summary": "Before becoming a household name in the Nigerian film industry, Edochie built a career in broadcasting."
 },
 {
 "title": "Watch: Roofs torn off and streets under water as severe weather hits US",
@@ -3505,93 +3616,9 @@
 "date": "2026-11-21",
 "url": "https://www.bbc.co.uk/news/articles/cmde1lj4yjxno?at_medium=RSS&at_campaign=rss",
 "summary": "The Russian embassy in Denmark has denied the allegation, which has led to Russia's defence attaché being expelled."
-},
-{
-"title": "Indian man sentenced to 19-plus years in plot to assassinate US-based Sikh separatist leader",
-"date": "2026-11-21",
-"url": "https://www.bbc.co.uk/news/articles/cq702ez8d4lwo?at_medium=RSS&at_campaign=rss",
-"summary": "Nikhil Gupta pleaded guilty to murder-for-hire, conspiracy to commit murder-for-hire, and conspiracy to commit money laundering in February."
-},
-{
-"title": "Nearly 600 women killed in South Africa within three months",
-"date": "2026-11-21",
-"url": "https://www.bbc.co.uk/news/articles/c69vwyjp0339o?at_medium=RSS&at_campaign=rss",
-"summary": "Police officials called for \"greater efforts to prevent... violence\" against women and children."
-},
-{
-"title": "Catherine Zeta-Jones' daughter says parents warned her about 'nepo baby' label",
-"date": "2026-11-21",
-"url": "https://www.bbc.co.uk/news/articles/cmgj35zvjyp9o?at_medium=RSS&at_campaign=rss",
-"summary": "Carys Douglas, 23, made her stage debut this year in Anton Chekhov's play, The Seagull, in the US."
-},
-{
-"title": "White House removes cyber-security chief after series of tech outages",
-"date": "2026-11-21",
-"url": "https://www.bbc.co.uk/news/articles/cwz0k3nn5p5mo?at_medium=RSS&at_campaign=rss",
-"summary": "He has been fired after losing the confidence of new White House chief of staff Stephen Miller, according to reports."
-},
-{
-"title": "What the new UK-EU deal could mean for future post-Brexit relations",
-"date": "2026-11-21",
-"url": "https://www.bbc.co.uk/news/videos/c90k6gl3lyxeo?at_medium=RSS&at_campaign=rss",
-"summary": "The BBC's political and Europe editors analyse the new agreements between the UK and EU."
-},
-{
-"title": "Cost of living protests sweep across Europe",
-"date": "2026-11-21",
-"url": "https://www.bbc.co.uk/news/videos/c6dx12ppeqn4o?at_medium=RSS&at_campaign=rss",
-"summary": "Thousands marched across European cities on Friday to protest against the cost of living and other issues."
-},
-{
-"title": "What we know about the latest Russian missile strikes on Ukraine",
-"date": "2026-11-21",
-"url": "https://www.bbc.co.uk/news/videos/c65y19wy3xl8o?at_medium=RSS&at_campaign=rss",
-"summary": "Russia struck bridges and railway stations in the capital Kyiv in a major attack."
-},
-{
-"title": "'I tell my son it's just fireworks': Life inside Yemeni city besieged by Houthis",
-"date": "2026-11-21",
-"url": "https://www.bbc.co.uk/news/articles/cx7v2d8q879eo?at_medium=RSS&at_campaign=rss",
-"summary": "Orla Guerin speaks to seven people trapped in the key city of Taiz, cut off from the outside world for weeks."
-},
-{
-"title": "Zelensky says Crimean Bridge strikes 'fair response' as he meets UK's Streeting",
-"date": "2026-11-21",
-"url": "https://www.bbc.co.uk/news/articles/c6wy0qj7w5zqo?at_medium=RSS&at_campaign=rss",
-"summary": "Ukraine's president says Kyiv acted after 109 separate Russian aerial attacks on bridges in Ukraine."
-},
-{
-"title": "Man convicted of starting Palisades fire in Los Angeles",
-"date": "2026-11-21",
-"url": "https://www.bbc.co.uk/news/articles/c64gn0gy8rj3o?at_medium=RSS&at_campaign=rss",
-"summary": "The 30-year-old LA resident was convicted of arson leading to wildfires that killed 12 people and destroyed more than 6,800 buildings."
-},
-{
-"title": "Deal with EU not dependent on tuition fees agreement, Miliband says",
-"date": "2026-11-21",
-"url": "https://www.bbc.co.uk/news/articles/cm9w9p4geke8o?at_medium=RSS&at_campaign=rss",
-"summary": "Brussels sources had previously suggested the bloc might not apply the wider deal until fees were lowered for EU students in Britain."
-},
-{
-"title": "French police officers sentenced for beating of music producer Michel Zecler",
-"date": "2026-11-21",
-"url": "https://www.bbc.co.uk/news/articles/ck9d7e9wvvweo?at_medium=RSS&at_campaign=rss",
-"summary": "The court has upheld the 2020 beating of the black music producer as an aggravated circumstance of racism."
-},
-{
-"title": "Tech stock sell-off drags markets down as Anthropic shares slide",
-"date": "2026-11-21",
-"url": "https://www.bbc.co.uk/news/articles/c6808ym10vzgo?at_medium=RSS&at_campaign=rss",
-"summary": "Pressures weighed on US markets, with the S&P 500 and the Dow Jones Industrial Average pushed into correction territory."
-},
-{
-"title": "In a year of AI solving maths problems, an Anthropic worker says he may have cracked the biggest",
-"date": "2026-11-21",
-"url": "https://www.bbc.co.uk/news/articles/c6pqr2g7w059o?at_medium=RSS&at_campaign=rss",
-"summary": "A mathematician at Anthropic says he used an AI to prove the famed Riemann hypothesis, though verification will take some time."
 }
 ],
-"lastOk": "2026-11-28 07:51"
+"lastOk": "2026-11-29 07:39"
 }
 }
 }
