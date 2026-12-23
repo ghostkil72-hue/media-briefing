@@ -1,9 +1,15 @@
 {
-"updated": "2026-12-22 12:06",
+"updated": "2026-12-23 10:59",
 "sources": {
 "assembly": {
 "label": "국회 공지사항",
 "items": [
+{
+"title": "기자회견 일정(23일, 수)",
+"date": "2026-12-22",
+"url": "https://www.assembly.go.kr/portal/bbs/B0000054/view.do?menuNo=600100&pageIndex=1&pageUnit=20&nttId=5367745",
+"summary": ""
+},
 {
 "title": "기자회견 일정(22일, 화)",
 "date": "2026-12-21",
@@ -455,7 +461,7 @@
 "summary": ""
 }
 ],
-"lastOk": "2026-12-22 12:06"
+"lastOk": "2026-12-23 10:59"
 },
 "schedule": {
 "label": "청와대 공개일정",
@@ -466,6 +472,15 @@
 "url": "https://www.president.go.kr/schedule",
 "items": [
 "00:00 성탄절"
+]
+},
+{
+"title": "10:00 2026년도 제54회 국무회의 · 15:00 중소기업인 경청간담회",
+"date": "2026-12-22",
+"url": "https://www.president.go.kr/schedule",
+"items": [
+"10:00 2026년도 제54회 국무회의",
+"15:00 중소기업인 경청간담회"
 ]
 },
 {
@@ -868,11 +883,17 @@
 ]
 }
 ],
-"lastOk": "2026-12-22 12:06"
+"lastOk": "2026-12-23 10:59"
 },
 "briefing": {
 "label": "청와대 브리핑",
 "items": [
+{
+"title": "제54회 국무회의 결과 관련 김성완 대변인 서면 브리핑",
+"date": "2026-12-22",
+"url": "https://www.president.go.kr/briefings/AiX025UE",
+"summary": "이재명 대통령은 오늘 오전, 제54회 국무회의를 주재했습니다. 오늘 회의에서는 「G20 정상회의 참석 및 페루‧미국 방문 주요 성과와 후속조치 계획」, 「2027년 경제정책 방향」, 「3대 민생프로젝트 추진 방안」, 「주요 민생범죄 대응 성과」, 「산업용 지역요금제 추진 계획」 등 5건"
+},
 {
 "title": "내 삶을 지키는 정부, 국민안전+(플러스) 프로젝트 관련 김성완 대변인 브리핑",
 "date": "2026-12-21",
@@ -1648,11 +1669,16 @@
 "summary": "이재명 대통령은 오늘 오후 청와대에서 장관급 인사 7명 및 중대범죄수사청장에게 임명장을 수여했습니다. 대상자는 아래와 같습니다. 1. 송두환 10·29 이태원참사 진상규명과 재발 방지를 위한 특별조사위원회 위원장(임명) 2. 이형일 부총리 겸 재정경제부 장관(임명) 3. 강신철 국방부 "
 }
 ],
-"lastOk": "2026-12-22 12:06"
+"lastOk": "2026-12-23 10:59"
 },
 "kmcc": {
 "label": "방미통위 공지사항",
 "items": [
+{
+"title": "2026년도 공공기관 종합청렴도 평가 결과",
+"date": "2026-12-22",
+"url": "https://www.kmcc.go.kr/user.do;jsessionid=VF-1QLNo9qV1_2bOM8Qiyw_BBusR_M_bYJmiGwAU.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69995"
+},
 {
 "title": "(방송미디어통신사무소 공고 제2026-143호) 정보통신망 이용촉진 및 정보보호 등에 관한 법률 위반에 따른 과태료 처분 공시송달",
 "date": "2026-12-21",
@@ -1662,6 +1688,11 @@
 "title": "(방송미디어통신사무소 공고 제2026-143호) 정보통신망 이용촉진 및 정보보호 등에 관한 법률 위반에 따른 과태료 처분 공시송달",
 "date": "2026-12-21",
 "url": "https://www.kmcc.go.kr/user.do;jsessionid=diKnPPOrbx10FFQ66SKnmGI6eD4HgQ8DkpWddlES.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69988"
+},
+{
+"title": "(방송미디어통신사무소 공고 제2026-143호) 정보통신망 이용촉진 및 정보보호 등에 관한 법률 위반에 따른 과태료 처분 공시송달",
+"date": "2026-12-21",
+"url": "https://www.kmcc.go.kr/user.do;jsessionid=VF-1QLNo9qV1_2bOM8Qiyw_BBusR_M_bYJmiGwAU.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69988"
 },
 {
 "title": "<(방송미디어통신위원회 공고 제2026-323호) 상품판매형 방송채널사용사업 최다액출자자 변경승인 심사 관련 시청자 의견청취 실시 공고>",
@@ -1739,6 +1770,21 @@
 "url": "https://www.kmcc.go.kr/user.do;jsessionid=diKnPPOrbx10FFQ66SKnmGI6eD4HgQ8DkpWddlES.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69977"
 },
 {
+"title": "<(방송미디어통신위원회 공고 제2026-323호) 상품판매형 방송채널사용사업 최다액출자자 변경승인 심사 관련 시청자 의견청취 실시 공고>",
+"date": "2026-12-17",
+"url": "https://www.kmcc.go.kr/user.do;jsessionid=VF-1QLNo9qV1_2bOM8Qiyw_BBusR_M_bYJmiGwAU.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69997"
+},
+{
+"title": "<(방송미디어통신위원회 공고 제2026-322호) 상품판매형 방송채널사용사업 변경승인 심사 관련 시청자 의견청취 실시 공고>",
+"date": "2026-12-17",
+"url": "https://www.kmcc.go.kr/user.do;jsessionid=VF-1QLNo9qV1_2bOM8Qiyw_BBusR_M_bYJmiGwAU.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69996"
+},
+{
+"title": "(과태료독촉장반송에따른공시송달)(방송미디어통신사무소 공고 제2026-142호",
+"date": "2026-12-17",
+"url": "https://www.kmcc.go.kr/user.do;jsessionid=VF-1QLNo9qV1_2bOM8Qiyw_BBusR_M_bYJmiGwAU.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69977"
+},
+{
 "title": "(방송미디어통신사무소 공고 제2026-140호)재산(예금) 압류 통지서 반송에 따른 공시송달",
 "date": "2026-12-14",
 "url": "https://www.kmcc.go.kr/user.do;jsessionid=wjcEql_184bQR4UGKIiEZhV5AnUcg1YGsah1owDD.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69944"
@@ -1777,6 +1823,11 @@
 "title": "(방송미디어통신사무소 공고 제2026-140호)재산(예금) 압류 통지서 반송에 따른 공시송달",
 "date": "2026-12-14",
 "url": "https://www.kmcc.go.kr/user.do;jsessionid=diKnPPOrbx10FFQ66SKnmGI6eD4HgQ8DkpWddlES.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69944"
+},
+{
+"title": "(방송미디어통신사무소 공고 제2026-140호)재산(예금) 압류 통지서 반송에 따른 공시송달",
+"date": "2026-12-14",
+"url": "https://www.kmcc.go.kr/user.do;jsessionid=VF-1QLNo9qV1_2bOM8Qiyw_BBusR_M_bYJmiGwAU.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69944"
 },
 {
 "title": "(방송미디어통신사무소 공고 제2026-141호) 재산(예금) 압류 통지서 반송에 따른 공시송달",
@@ -1837,6 +1888,11 @@
 "title": "(방송미디어통신사무소 공고 제2026-141호) 재산(예금) 압류 통지서 반송에 따른 공시송달",
 "date": "2026-12-10",
 "url": "https://www.kmcc.go.kr/user.do;jsessionid=diKnPPOrbx10FFQ66SKnmGI6eD4HgQ8DkpWddlES.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69962"
+},
+{
+"title": "(방송미디어통신사무소 공고 제2026-141호) 재산(예금) 압류 통지서 반송에 따른 공시송달",
+"date": "2026-12-10",
+"url": "https://www.kmcc.go.kr/user.do;jsessionid=VF-1QLNo9qV1_2bOM8Qiyw_BBusR_M_bYJmiGwAU.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69962"
 },
 {
 "title": "「방송 분야 AI 활용 윤리 원칙」 시행 안내",
@@ -1959,6 +2015,16 @@
 "url": "https://www.kmcc.go.kr/user.do;jsessionid=diKnPPOrbx10FFQ66SKnmGI6eD4HgQ8DkpWddlES.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69957"
 },
 {
+"title": "「방송 분야 AI 활용 윤리 원칙」 시행 안내",
+"date": "2026-12-09",
+"url": "https://www.kmcc.go.kr/user.do;jsessionid=VF-1QLNo9qV1_2bOM8Qiyw_BBusR_M_bYJmiGwAU.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69960"
+},
+{
+"title": "(방송미디어통신위원회 공고 제2026-320호) 2026년 상반기 유료방송사업 가입자 수 및 시장점유율 공고",
+"date": "2026-12-09",
+"url": "https://www.kmcc.go.kr/user.do;jsessionid=VF-1QLNo9qV1_2bOM8Qiyw_BBusR_M_bYJmiGwAU.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69957"
+},
+{
 "title": "2027년 정부포상 및 정부시상 운영계획 사전공개",
 "date": "2026-12-05",
 "url": "https://www.kmcc.go.kr/user.do;jsessionid=hiS86L6kuXmumWpYgTNzmcp8iuozfZumLfQFCY8g.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69937"
@@ -2037,6 +2103,11 @@
 "title": "2027년 정부포상 및 정부시상 운영계획 사전공개",
 "date": "2026-12-05",
 "url": "https://www.kmcc.go.kr/user.do;jsessionid=diKnPPOrbx10FFQ66SKnmGI6eD4HgQ8DkpWddlES.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69937"
+},
+{
+"title": "2027년 정부포상 및 정부시상 운영계획 사전공개",
+"date": "2026-12-05",
+"url": "https://www.kmcc.go.kr/user.do;jsessionid=VF-1QLNo9qV1_2bOM8Qiyw_BBusR_M_bYJmiGwAU.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69937"
 },
 {
 "title": "2027년 상반기 공동체라디오방송사업자 재허가 신청 안내",
@@ -2352,63 +2423,109 @@
 "title": "방송미디어통신위원회공고제2026-304호(미디어다양성위원회 규칙 일부개정)",
 "date": "2026-12-02",
 "url": "https://www.kmcc.go.kr/user.do;jsessionid=gJ_5FVu6OzdTs8hJ7oAMjiii7QG4ycDql_3Ph_Lk.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69906"
-},
-{
-"title": "방송미디어통신위원회공고제2026-301호(보편적시청권보장위원회의 구성 및 운영에 관한 규칙 일부개정)",
-"date": "2026-12-02",
-"url": "https://www.kmcc.go.kr/user.do;jsessionid=gJ_5FVu6OzdTs8hJ7oAMjiii7QG4ycDql_3Ph_Lk.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69905"
-},
-{
-"title": "방송미디어통신위원회공고제2026-305호(방송시장경쟁상황평가 위원회 규칙 일부개정)",
-"date": "2026-12-02",
-"url": "https://www.kmcc.go.kr/user.do;jsessionid=PDrurMhDbNqnrH7edppcCYRiysi5ZEVfjMXm0sHs.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69907"
-},
-{
-"title": "방송미디어통신위원회공고제2026-304호(미디어다양성위원회 규칙 일부개정)",
-"date": "2026-12-02",
-"url": "https://www.kmcc.go.kr/user.do;jsessionid=PDrurMhDbNqnrH7edppcCYRiysi5ZEVfjMXm0sHs.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69906"
-},
-{
-"title": "방송미디어통신위원회공고제2026-301호(보편적시청권보장위원회의 구성 및 운영에 관한 규칙 일부개정)",
-"date": "2026-12-02",
-"url": "https://www.kmcc.go.kr/user.do;jsessionid=PDrurMhDbNqnrH7edppcCYRiysi5ZEVfjMXm0sHs.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69905"
-},
-{
-"title": "방송미디어통신위원회공고제2026-305호(방송시장경쟁상황평가 위원회 규칙 일부개정)",
-"date": "2026-12-02",
-"url": "https://www.kmcc.go.kr/user.do;jsessionid=hiS86L6kuXmumWpYgTNzmcp8iuozfZumLfQFCY8g.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69907"
-},
-{
-"title": "방송미디어통신위원회공고제2026-304호(미디어다양성위원회 규칙 일부개정)",
-"date": "2026-12-02",
-"url": "https://www.kmcc.go.kr/user.do;jsessionid=hiS86L6kuXmumWpYgTNzmcp8iuozfZumLfQFCY8g.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69906"
-},
-{
-"title": "방송미디어통신위원회공고제2026-301호(보편적시청권보장위원회의 구성 및 운영에 관한 규칙 일부개정)",
-"date": "2026-12-02",
-"url": "https://www.kmcc.go.kr/user.do;jsessionid=hiS86L6kuXmumWpYgTNzmcp8iuozfZumLfQFCY8g.servlet-aihgcldhome20?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69905"
-},
-{
-"title": "방송미디어통신위원회공고제2026-305호(방송시장경쟁상황평가 위원회 규칙 일부개정)",
-"date": "2026-12-02",
-"url": "https://www.kmcc.go.kr/user.do;jsessionid=q_FFIjEG4O5DS1ZNTYq6HzP0-T3oCJe8xFRrgwoR.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69907"
-},
-{
-"title": "방송미디어통신위원회공고제2026-304호(미디어다양성위원회 규칙 일부개정)",
-"date": "2026-12-02",
-"url": "https://www.kmcc.go.kr/user.do;jsessionid=q_FFIjEG4O5DS1ZNTYq6HzP0-T3oCJe8xFRrgwoR.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69906"
-},
-{
-"title": "방송미디어통신위원회공고제2026-301호(보편적시청권보장위원회의 구성 및 운영에 관한 규칙 일부개정)",
-"date": "2026-12-02",
-"url": "https://www.kmcc.go.kr/user.do;jsessionid=q_FFIjEG4O5DS1ZNTYq6HzP0-T3oCJe8xFRrgwoR.servlet-aihgcldhome10?mode=view&page=A05020000&dc=K05020000&boardId=1112&cp=1&nop=10&boardSeq=69905"
 }
 ],
-"lastOk": "2026-12-22 12:06"
+"lastOk": "2026-12-23 10:59"
 },
 "cnn": {
 "label": "CNN",
 "items": [
+{
+"title": "Trump says ‘no immediate plan’ for Iran after meeting with new Israeli prime minister",
+"date": "2026-12-23",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBBTlBFcEFZV1B2NE9UVWN4dzBFNldQSndfZFRqbUNMaUlTYS1wUXZ1MmJobkNKeHdqUFNLMUlfcmVRRlJmaElHeVN3Z3VfWlRkaFQ1RGU5QWpZUEJ2QlpiY0NmdFE2NUpyZm5hakVqS2JqNUxqVVE?oc=5",
+"summary": "Trump says ‘no immediate plan’ for Iran after meeting with new Israeli prime minister&nbsp;&nbsp;CNN"
+},
+{
+"title": "NBA awards expansion franchise to Las Vegas",
+"date": "2026-12-23",
+"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EeWlXUWxwQ3ZWWk05V2dHbl9nTkI1V1BwRUQ5NTRKSDRxRGs2STgySEIwZm9lYml6aGFqVXl2QzNFazFtdTJ2Y21zNTRsckV6ZzF4UUNwazllQWRKMVNxb0JIZ2xHRVE5cVh4SmM4U1I0X3ctTUpV?oc=5",
+"summary": "NBA awards expansion franchise to Las Vegas&nbsp;&nbsp;CNN"
+},
+{
+"title": "At least 23 people die after a landslide in Peru amid warnings about the effects of ‘El Niño’",
+"date": "2026-12-23",
+"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON1Bnc0h4QlloY0JkWWJuNG5NWFp6ckNqRUtfMml2SnBWbGNfUzktSHhkTlBMNkZyTE9nQ0NhMWVnWkhrbE5ycWpGLWJVYzd6NUlxSjIzTmJtMmI5ZWZya1NXSUtwbWFRVlJuVEZfR0F6dVd1d2FQaTNJZUlZSl85OGQxNVZ1WlRLbWZmQzlCMGppSkRSOVh3dUJtbw?oc=5",
+"summary": "At least 23 people die after a landslide in Peru amid warnings about the effects of ‘El Niño’&nbsp;&nbsp;CNN"
+},
+{
+"title": "Trump names new White House communications director",
+"date": "2026-12-23",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOSVIyQjNLREVxTXVFcWJvMXRZSF9zaFZENzZiZEFqVHFXdVNkSC1aVVZmc21sLXp3aEhZd2pQWU54TXhyVGhWdVVBcHJhQktfeE44Y3ZGZk5rX2MtcURkMk1aRWQ5R1dLck1fYU5rUmhVSks1cXhkWnZaSGFIbndJV0ZVZTViRG1U?oc=5",
+"summary": "Trump names new White House communications director&nbsp;&nbsp;CNN"
+},
+{
+"title": "4 men arrested in fatal shooting of a Florida college student at a campground",
+"date": "2026-12-23",
+"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQRjk0STdaY01LUFd6bUtqMTZuejFIcVh0VGZjdkV5TVVTVmRJWlNvZHdUWVFUOHdkVkFEa09vaV9LY0NhQ3JRb3VDZWtfMTg1M2sxdkFiajBYdEVBeTY1dGJVQmpGNnlWcEhsR0xXWEZoYmZUMU5MWDdDSGVDT3VjTXdaZWlKMk81VE1F?oc=5",
+"summary": "4 men arrested in fatal shooting of a Florida college student at a campground&nbsp;&nbsp;CNN"
+},
+{
+"title": "Why Trump’s hostile takeover of the Red Cross building should ring corruption bells",
+"date": "2026-12-23",
+"url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3WnQteWFvMXhFX2g3SWlYVzhyNThNeFBGb3ZkSFJTQV9FeUVDSTNPNEpHTXBpZUVIeS1PS3ZXbkxoVnZWQ084bzVENnVRbmJVOW5GS2loQU90SnpORHViTEN4M1c2WldVSXpBUjllNFhmNGdrN3dKTGQ4VQ?oc=5",
+"summary": "Why Trump’s hostile takeover of the Red Cross building should ring corruption bells&nbsp;&nbsp;CNN"
+},
+{
+"title": "Trump says he doesn’t know if admin ‘will be able’ to sell Red Cross HQ after deal sparks blowback",
+"date": "2026-12-23",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObV9MNjd6Q1pYX2hCLUZzcHlIbjZUSV9EVFU5ckhZYmR2SVVrUU8xR2tla1RyRGZxVHQyRHdsQlA0NFJKVnVDajJkckFKdUdvdV9lbzd0VGlITUVlajRWZjNMT2FodTJndTYtN2pPZF9qUTRYNFJLMVYxVjAtX3hzTE5xZTVvanc?oc=5",
+"summary": "Trump says he doesn’t know if admin ‘will be able’ to sell Red Cross HQ after deal sparks blowback&nbsp;&nbsp;CNN"
+},
+{
+"title": "SantaCon-vict: Organizer of annual Christmas crawl accused of stealing over $1 million intended for charity pleads guilty",
+"date": "2026-12-23",
+"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX0VjTVk4MUlyVk53UVMySktWXzhGU182eDdvTmxDTnROUlBySUxRVnowbVd3MlQzYndlNHN5ZFVJbnhxR19MTTAzUXA2U2gzclU2bzJyZTBiaGJDMTNZaElpb2Etb0Jic1NxMnlESmxmZUc5ci1QYnJGR1RxcTNxVDVhMnQzTVJ4?oc=5",
+"summary": "SantaCon-vict: Organizer of annual Christmas crawl accused of stealing over $1 million intended for charity pleads guilty&nbsp;&nbsp;CNN"
+},
+{
+"title": "Hegseth summoned to testify before Congress on Iran war",
+"date": "2026-12-23",
+"url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeU80bjFHVE9BeExYdHJfc0dESU5QTFd6emhKdnpVLWpGVlFMbXNVRlhLd2VEemZEcDVsSTN4WUNkZTJudF9jUVF4N1I4RVJ3bE9XZ21ZNV8tckVYQzJSSzg0Z2UxbmxNUDRhLUdSWk92Q3B4ZlVNWlRoTm8wd3E1d0tUYjl6cEJuU0E?oc=5",
+"summary": "Hegseth summoned to testify before Congress on Iran war&nbsp;&nbsp;CNN"
+},
+{
+"title": "Iran grants women motorcycle licenses for the first time",
+"date": "2026-12-23",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZlBHM3U1YUpFOVNhZ2U2Z1JrWF9BWS1PUVFQVW96b3prb1NoWVNLTVRsRkxEMzAxVXN3MTVMYVg4OTdQaWVIM2VzOGloZWpnR2piYjRoOHV1QndScVFnT3BzUjBfd0JzcmF3QU41OHU2T1ByUTF3VkRicTlPVUQ0ajVoZFBHWnNYRXNWZ1VKd0ZaM1RD?oc=5",
+"summary": "Iran grants women motorcycle licenses for the first time&nbsp;&nbsp;CNN"
+},
+{
+"title": "New York boat captain pleads guilty after deadly capsizing",
+"date": "2026-12-23",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSbjNvN0dTNDVJNFk3TUZsYVVjYmIxeHd6ZklOMmwtWUNTT2NJMVIxYUFhRmd4Yl9SZXplZG50VmdsV3hRSFRmanlOMWJMcDBGcWtnd1JBaGNSbjVHYWpLTTE5Z1pKdkhNVEs0Q1FtVVI5MUZ3YnRSdGxB?oc=5",
+"summary": "New York boat captain pleads guilty after deadly capsizing&nbsp;&nbsp;CNN"
+},
+{
+"title": "CDC estimates it will take three to seven years for US to regain measles elimination status",
+"date": "2026-12-23",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBta3NIYmctamFfcVl6cGdLN2FITkpVZzN2cmFDU3NBQ0F4aXNBaGJiUHQ1cnQzTTdSTmxEUnlvQWxrNm9VbFl6aXRMSzJ3TEZrU2RRMW00OVMtTi04ZVkwNGhUNUZkTUlNQlhyc25nNA?oc=5",
+"summary": "CDC estimates it will take three to seven years for US to regain measles elimination status&nbsp;&nbsp;CNN"
+},
+{
+"title": "Maradona’s doctor sentenced to 10 years in prison over soccer legend’s death",
+"date": "2026-12-23",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WZ19ITUdwVnRtZGp4aXZnY0JoeVJPbHFqYWlyT2NBR1BRZW5UN3ZYQ0FrcW5Dbl9fMk1mMG55ZzZQS3VSQWk4X1lkV1RHdzY3M01ma0Y2QTB6Q3hPNEJZMWp0LTJOYWtmWGVKNi1Wb3pqMmR6YmFGTjdkZXA?oc=5",
+"summary": "Maradona’s doctor sentenced to 10 years in prison over soccer legend’s death&nbsp;&nbsp;CNN"
+},
+{
+"title": "Iraqi leader tells US not to use country to attack neighbors after lethal drone strike",
+"date": "2026-12-23",
+"url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4wUFBNUEJpMG5aUDEtaWZrNndXZDlLYkNQN0Rtejh2U3F0eDJ1elZZWGNOazNSSDM2X0luek9TaHBBbmgyMHFvMkZQVzdTZFZ5cDJOcXZDY050eVlWTDlUS21vQ19WSEI4ZU9NdDJpLVdRUDhOS0JuVWZtOVY?oc=5",
+"summary": "Iraqi leader tells US not to use country to attack neighbors after lethal drone strike&nbsp;&nbsp;CNN"
+},
+{
+"title": "AI is altering human-made designs — and it’s making people mad",
+"date": "2026-12-23",
+"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pdFZidkx5SkNrYXg1UHJkdUlzdER2MGtxYXVLNnlURkNRWlZ2eWZpeUZWY21fTkJ3NF95eE9CeC1IQjJKeGt5eDNlWEN6dDcyZVBrUXBHR3p0bW5PS3Q5Z0RUS3hwaFdMWHhyQ183MkdZcDJkZXk2emswZm1WZw?oc=5",
+"summary": "AI is altering human-made designs — and it’s making people mad&nbsp;&nbsp;CNN"
+},
+{
+"title": "Have influencers finally lost their influence?",
+"date": "2026-12-23",
+"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BUm1YZ1YxNTRvWGstSE4tM3pJX1ZwWjZtczJwR1ZZVTFXZi1lMGZUb1RocFdpMWNfdHBNYnpxZkpWVTJqTlZkc3BvS25aRk9hdnl4dGkwUlNEUHRTN0F3MjNjR2hrT19paTc4QWhOUQ?oc=5",
+"summary": "Have influencers finally lost their influence?&nbsp;&nbsp;CNN"
+},
 {
 "title": "Lauren Boebert resigns early from House after losing reelection",
 "date": "2026-12-22",
@@ -2528,6 +2645,90 @@
 "date": "2026-12-22",
 "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbE01SEExUHJBNWdaeWZUeDh1THhqUy12WFY5WEJ1TzduS3NpUHdBR2ZEXzZQeVdoMC0xRHVfUk5NN1R4QUJVS2tVY3Nvbnh1U1k3YkEyb0pMTm9kM1VzNzhCV2hla1dBeVFYWVpIYXJ5VnM5VjlXSDBPUzIzal9qTVRNTWM5M2xBRWJpbElxRG4?oc=5",
 "summary": "Senators left town without confirming Trump’s pick for top cybersecurity job. Her fate now hinges on Democrats&nbsp;&nbsp;CNN"
+},
+{
+"title": "Americans have a secret shopping weapon: AI chatbots",
+"date": "2026-12-22",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5clNaWTRZREdOcndOMmFNR0xkVHdld3U2SnFUU1RjbUJiZ3lheVY0Z3R2OXRBS05hMXlYUWJxUlJ0dEJQTGZ3N1gwcWRRQlhXbGhmNnFwbXlWMVRVVHVfTUZfVnk5c0d5WFMtRFFlSTROUQ?oc=5",
+"summary": "Americans have a secret shopping weapon: AI chatbots&nbsp;&nbsp;CNN"
+},
+{
+"title": "Six Flags failed to notify regulators of injuries linked to its X2 roller coaster",
+"date": "2026-12-22",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaDJVbXBhMUhJeUtmNk1WT01iRVB5TFlwazYzNzVQdEk5anJYdTg3VUMxYzMzaDBITUxxRXZ5bm90WUZEZDlKbjdGbzV0UnhVSXhSc3lfellRY1k4N3haQkRNQUxQZ2hscmhxeFVSMnpoTmlRdkJxZzk0YXNJdnM2U1JHMXdMUzg?oc=5",
+"summary": "Six Flags failed to notify regulators of injuries linked to its X2 roller coaster&nbsp;&nbsp;CNN"
+},
+{
+"title": "A very human problem is supercharging AI cyberattacks",
+"date": "2026-12-22",
+"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1oaEV0dlpGOE91UE16aGxMcDRzaVJhc3ZQRHp1cEhMV2Fyem04bENhTFJEQ3ZwdUpUdDViLW03VmUwYlR2eUxfSDJXRmxkV3BHVWJEWElmeG5PYXowVWx5SGZ5NEFNSmhPVFJsRXF5ajJ6OXhmU2ptQmh1amVqbG8?oc=5",
+"summary": "A very human problem is supercharging AI cyberattacks&nbsp;&nbsp;CNN"
+},
+{
+"title": "Why track and field’s biggest stars are becoming content creators",
+"date": "2026-12-22",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Zb2Y0M2hXYjZ3LVhVaG9UMnlyT1NOUEpfaGl1SGR5eWtYUmtwOW8yZWowNTNkSDBiaWQ0VG9QOUhGNUd6ZG9udVJPcEVjWXZJRk5lMFFsZXpERzkwVTQ5OVVlTENwVHo1YnNIX1RiYnREREZLbHpRTA?oc=5",
+"summary": "Why track and field’s biggest stars are becoming content creators&nbsp;&nbsp;CNN"
+},
+{
+"title": "Woman whose chaotic ICE arrest on a Seattle airport jet bridge was captured on video has been released",
+"date": "2026-12-22",
+"url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZTA5XzFkd18ybUI2SzlhMzBmQUVMdzBWcHFkRE51Q09hR19TaExqdmc0SjlmSElwREw0cldpVlV0NGhBRWwzSHg3cU80TzRuN0lwbDVkUFFRdjgwN2hKOGdseWFOaGwyM0o3b2ZZTnBlZnFMdmZxbEhiZGp6UkxGMUN2blU?oc=5",
+"summary": "Woman whose chaotic ICE arrest on a Seattle airport jet bridge was captured on video has been released&nbsp;&nbsp;CNN"
+},
+{
+"title": "Death toll from Serbia’s explosives factory blasts climbs to 20",
+"date": "2026-12-22",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2JfTWZQQm0xNWJxbERBOUtwUWkzc2RrYUNoNkVJTjRyTldmWWhmSmpGNGRDb3NyWFdiWE8yaTBlRUE3cDFvWmlqMHNaRzRPWU9CeDQ1YXRUZDJzMFFNUWVNVzhNTXh5UE5lQlFXQWtPRlg3SkFobFlCYzZmWVhRMmp6SG9RODQ?oc=5",
+"summary": "Death toll from Serbia’s explosives factory blasts climbs to 20&nbsp;&nbsp;CNN"
+},
+{
+"title": "The long-shot Democrats determined to prove their wins were not a fluke",
+"date": "2026-12-22",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE10LXowU0N0QV9MMHg2YV9qMV9EaVpyWVVzd2xxM3Y1VnFfMDJ1QnJwNGRjSzkwemw0VjlLdzNhc2hpakhtX0Yzb1Z1eWVZeHJRTkdNeFBIT3dFLUJoWVBXalZ1Y0x0WlpmSnJHOUhMTU84OEZyYi0zbA?oc=5",
+"summary": "The long-shot Democrats determined to prove their wins were not a fluke&nbsp;&nbsp;CNN"
+},
+{
+"title": "JD Vance shows he’s not the alpha dog the right is looking for",
+"date": "2026-12-22",
+"url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jZkRzQVp0eFdRZXQ5elk5VlQ4NWpUSG9BRldlbWhpXzNQLXc3UFBfRzA1UjNyQmlzcFdUd09sNTVMN0NnWS1RdEdJY3VjWGlMOEVuU2xzUURFeDItdHNEODhDbzU2NlJ3OUt6OGdWb3hzdw?oc=5",
+"summary": "JD Vance shows he’s not the alpha dog the right is looking for&nbsp;&nbsp;CNN"
+},
+{
+"title": "They chased their dreams of living in southern France. Then summer arrived",
+"date": "2026-12-22",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNU2JQclRaM3NnbHhDb18zU0NFRFN3aVU1RlZvZW5XVlVxMlRGSHR6X05OU21icU4yQ2lNZ3VwcGJUZDlYaXJ6Vkh5LUx1UFBobjJIMWxRWHJFMG9Qa0N1UWoxcVlULXAtYk15QjRxTUxfYl90cXRrUS13QTZoOEpybDdSd0hRc1NYRXY5bUUxdEx2bVJIc2Vj?oc=5",
+"summary": "They chased their dreams of living in southern France. Then summer arrived&nbsp;&nbsp;CNN"
+},
+{
+"title": "UN set for first caretaker secretary-general in 65 years after failing to agree on permanent leader",
+"date": "2026-12-22",
+"url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdDR5NnczUkpOR21fWS1fNjRIYzZWRXlleWJudlg3TmJMbldaZUIwV0I2WHE2SXpoSllLLTlxZlpQcEQ3MTd2QWd5eW9oX0ZNRmY4eFFjczNSVkFra202aTlXdjNqWWpGTEJiUDNUMXNnblRFeTBPckljbUsxcGFDUWwtakhVTjFQR2NVYmp4Z09RbVVp?oc=5",
+"summary": "UN set for first caretaker secretary-general in 65 years after failing to agree on permanent leader&nbsp;&nbsp;CNN"
+},
+{
+"title": "‘Artificial’ is the scariest movie of the year — and it’s real",
+"date": "2026-12-22",
+"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxObTBCdnlIcnNFRGdpZjRTZGdzbmNnZUxTcmU2T2gxM0JnbGRTMnpIVnlNRzhCR2Y5ZVdsSm02bFRzUG4yVGw1RTR3d1ItRVRmZ05oYkxoOEJBc1VPa2gzd2tWZktjOFdpTnp5b3FsaWNoU1hjdzFJM1VWcE9fTjdrY0Vn?oc=5",
+"summary": "‘Artificial’ is the scariest movie of the year — and it’s real&nbsp;&nbsp;CNN"
+},
+{
+"title": "AI is trying to teach our kids about sex — and it’s terrifying",
+"date": "2026-12-22",
+"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUmxNSXF2c1IyV2xzRWg1OVJCRUg2RnpqMkUzZTVLanVQZ1ZKRjhWZFNpd2xVVG5lQkN3a0VKQk4zeWoyQkhxR2dRMnhGQ3VJOGtuRERKUmNUOFFRZkNUUzhsUVVaWmxnWTN6SUZYT01kc0xIby1jVXMwMDV4MUZ4S1BmeVVjT0U?oc=5",
+"summary": "AI is trying to teach our kids about sex — and it’s terrifying&nbsp;&nbsp;CNN"
+},
+{
+"title": "Analysis: Russia’s combat losses may be shocking. After five years of war, don’t expect Putin to waver",
+"date": "2026-12-22",
+"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV29STGlzTU1mcmdjaXZPT2pWQmdtOFM2X1RSZU15OVNhenMybVZmd0ppakdrdDQ2YXpva0JWS3JKaU1kdFhfbUk3TmNQb0lNQXdHX0dZZFlaMExRRmxuNDN6ZHQ1RUNReC1TYjBzdncwUWhoZmc2RmQxRWJvbzFVckkyOWcxeXhuMGM0Smw5M2IwQktkNDRv?oc=5",
+"summary": "Analysis: Russia’s combat losses may be shocking. After five years of war, don’t expect Putin to waver&nbsp;&nbsp;CNN"
+},
+{
+"title": "Top Democrats vow to stop plan to sell historic Red Cross HQ to Trump’s library foundation",
+"date": "2026-12-22",
+"url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOEZVWHhQbnEyUUhkVkV6WXlBQk50YkNqUU1SRlRQM0tkN3dtZVA5THUtd3lWRHFNV00tNlVLWmVQdTMtYkVwLXY0NU1yLWt6ZE83U3ktc2lFUUw3c1JlRjJKSVdMT0xrYzdaX2ZySHVOazloSGdzUFhpdldPYlpQTUNlTQ?oc=5",
+"summary": "Top Democrats vow to stop plan to sell historic Red Cross HQ to Trump’s library foundation&nbsp;&nbsp;CNN"
 },
 {
 "title": "A storm sweeping the country could disrupt Christmas travel",
@@ -3128,193 +3329,73 @@
 "date": "2026-12-18",
 "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbHBLNUdPRjNjSjNIRFdUdkRBOGYxaWNKYzJfeU9hOG16cEJrLUlfVTBaeGJrYjN2a2xfcS1wWWJQbHp2SkRubDRkUGNyakxCZHdwd2d6M0ZfdlFQTXphOEZJOEZFdjdWYXBSRzYta1BvcmtQMFl3ckNONFgtTkE2dUxwYS0?oc=5",
 "summary": "Epstein bill veto shows Trump is in burn-it-all-down mode&nbsp;&nbsp;CNN"
-},
-{
-"title": "Two massive games and the return of Saturday football: Here’s what to watch in the NFL’s Week 15",
-"date": "2026-12-18",
-"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvRTJzVnpfSzZ5d2JjQzFJRnZ6RE1Fa3E4b244NmZuQ1p3WTRCTlpjaHZBUnh6bXFGX0JlYUIzMEdMbExVMlA0UFRQV1lMdkNRUVJ1R0FoWmF1UWJqbi1pUjlhX3NHSjJydThaODI3aw?oc=5",
-"summary": "Two massive games and the return of Saturday football: Here’s what to watch in the NFL’s Week 15&nbsp;&nbsp;CNN"
-},
-{
-"title": "Umar Kremlev: EU sanctions Russian businessman who helped fund Trump Jr.’s wedding celebration",
-"date": "2026-12-18",
-"url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTlpFcWg1ck9hSnhLRldUaUUwYU8zeFNoeXA2NmkzaERkMGs0eVJDVUFYX2Jlek9jdGpsaHdONFcwVXpuUmJBQl9SYXExT1J6NENrMkNWZlNhQVY1TUpoUWxPemw0TkUzREhEbkpubUtjYUJrblNxRV9DUHY5UjRJZjBMS3h2YmRmdDBkWElTMVNXSHJtVGlZ?oc=5",
-"summary": "Umar Kremlev: EU sanctions Russian businessman who helped fund Trump Jr.’s wedding celebration&nbsp;&nbsp;CNN"
-},
-{
-"title": "How moving to Prague in his fifties helped this American turn his life around",
-"date": "2026-12-18",
-"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1nTVFfdVhVUDdEV1JQSm1VRlVaQjgxeDRxMmx1TklfczdVYnY3VFE5LUxIdVllTVNsdVYyMGduOENsNE5zdnNpZDdpV1FHOHlnYWFiQmJCbkM1a0pSWDlLcFhCejBxOEdUSWNBQ0VaN3kzS0Uxd05HcUJwU2ozQQ?oc=5",
-"summary": "How moving to Prague in his fifties helped this American turn his life around&nbsp;&nbsp;CNN"
-},
-{
-"title": "‘It was a hellhole’: New Mexico Democrat recalls Epstein’s ranch",
-"date": "2026-12-18",
-"url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTVtOWhSM25TcUYyMmhHdDd0VjUxV2MxNnloeGVYbzZ4bllkaXJWYkpJODh0MlBhQkNDVEdQbnpOMmZ4ZHJsYkp4RmlLZXNQLXJGbGMwWVdJNFFFNGJjMXhpNmVvSFRGeXFncTBzWDNvNHFQbWNrY0NiM0RIdDR6aWVGWGxqVVlGWkp6TVplX0c1a0x2V2x2d1N1ZDBmRl9fOHBja1luRnlzQllRMGpXNA?oc=5",
-"summary": "‘It was a hellhole’: New Mexico Democrat recalls Epstein’s ranch&nbsp;&nbsp;CNN"
-},
-{
-"title": "New York City Council passes Mamdani-backed bill on Amazon’s delivery practices",
-"date": "2026-12-18",
-"url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrYUFsN0k1UjNsQmlVQ1dLbDZ4ckFmOTNsS3RYZUJ0WHptMDBRYWJQeXZqSHlOQ3ljQ19iTTM4OXBqWThSRnN6OFJKeGtqUFZ4REdpWExUdEFSMUlfNVB3X0ZYWXFrcF82LVdDbzdPdEo?oc=5",
-"summary": "New York City Council passes Mamdani-backed bill on Amazon’s delivery practices&nbsp;&nbsp;CNN"
-},
-{
-"title": "College Football Playoff expansion’s hidden cost: A city scrambling to fill a $25 million void",
-"date": "2026-12-18",
-"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRnBKMk5mTm9KN21Sc1U1U1A5NjQxdVVLS2Y1Q1JYUDN1RTZtdXRDdXl3TWl1Z29wQWxWQWJGcGNjYWlSUFJUS213QW5BTkJ2TjBpOU9RejlfSURUM2dqeXUtZGdFWUZ0MGtuU2pyREZreDUzM2ExLXhqOFhsOXdfRlVYLVNQUQ?oc=5",
-"summary": "College Football Playoff expansion’s hidden cost: A city scrambling to fill a $25 million void&nbsp;&nbsp;CNN"
-},
-{
-"title": "UK PM’s plan to scrap the House of Lords faces unusual palace response. What comes next?",
-"date": "2026-12-18",
-"url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcGpGd1ByVnVZOFVCU2xNV0lLNkZpbjdYX3FTc1hsWnE4MW56RU9KeDExTVczQUlSUGFSaF9zMFZyRFZnWXBwT3ZUNXEtYk43Vm84YVhsN0xOTU1iREhyOU9HWkYxLWx5S3J5OTJ3dkxCMkVMMkV1X0pvajZWNVBQZ1B0VE9XQWxiX2xuX3RmeG0wV0lPV1lMLWJyVQ?oc=5",
-"summary": "UK PM’s plan to scrap the House of Lords faces unusual palace response. What comes next?&nbsp;&nbsp;CNN"
-},
-{
-"title": "Why was a second Epstein law needed, and what’s inside?",
-"date": "2026-12-18",
-"url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSkhUeEtaLXhWaG1wR3BDXzhPaDltU0w0d2FtVm5XRmVWVFNBRUdFVzA2cmdCMmgyWUktQTdzQ0xCQUc4NUhPSjNUUzM2d0RxVE9GRWxsSGJCc185VjR2NE40cUptLW10RHBzck5xZm9WYzQ4LTBKSnRNM0t1M1BsSDBR?oc=5",
-"summary": "Why was a second Epstein law needed, and what’s inside?&nbsp;&nbsp;CNN"
-},
-{
-"title": "Trump’s Gaza team employed a new talking point in the Oval Office: Hillary Clinton",
-"date": "2026-12-18",
-"url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZUMzNTZ4V1dKRFVDN2d1MWl4alNYRjFDOG9IVEUtWDVoZ3JhSDRBbHNIanVwb202RmhhaG5NTmxIUFZrVnl6M0M1WjFvdXhEWDVBMWRhT3A3VGd0MTUtdlcxc0JQOEd4bTVVcEVTWWVXTFhMZTA1NW16bEZhdV9ZTnlMdmdwV2NjMFBr?oc=5",
-"summary": "Trump’s Gaza team employed a new talking point in the Oval Office: Hillary Clinton&nbsp;&nbsp;CNN"
-},
-{
-"title": "Attorney General Blanche insists DOJ would fight Epstein bill in court",
-"date": "2026-12-18",
-"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNFUtT1M5RGNPMUxYWFNaRWdfMHRSTjJ2RTQycWFtS2x5R2xqc19sa1Ita0ZLazNGb2RuRUl5Q0I5bEtNaEVCOWZGaDFqc2Z2cXQ2djZFRmt2eWxtS1FTdWRfUTVkRTN5amZuN0JuTFl0c3J4MzZtZ2dmOUxRcWVNeWlGcG01VWRFbTB5RXpraHMyU1lybmk1R0tiMHFrQ000UUd0ZDhR?oc=5",
-"summary": "Attorney General Blanche insists DOJ would fight Epstein bill in court&nbsp;&nbsp;CNN"
-},
-{
-"title": "‘Moonshot’ project aims to build a ‘Refugee City’",
-"date": "2026-12-18",
-"url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBHa2RhMVhBRm5yT2dtZmpCdnNNUFQwd1RaeHRuMmo0UW1lTDJvMEtOOVpOUXNZY1FwemV6NGVrMGgtYWgwT0EzUXB5alVLaXcwdWlHMmNQYUdUdWc5ZEtQNVlJOEdVZw?oc=5",
-"summary": "‘Moonshot’ project aims to build a ‘Refugee City’&nbsp;&nbsp;CNN"
-},
-{
-"title": "Inside Sobrino de Botín: How the world’s oldest restaurant has survived 300 years",
-"date": "2026-12-18",
-"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNb2hqekNtLVQ0aEpLeDBWdEY5bUFsR3FpMzF0NEhRaWxGSVZ6amFQRFFrRDJzd1FvZVByUUxUMThTQ0NuaTRhMHNEenlUTU1CY290RDdrWlNpRVhQRG1XM0ZGbUhhTDBiVWpuZFExVERXUFdVUVFITHdkVWExcmdFbUJCaHZkdw?oc=5",
-"summary": "Inside Sobrino de Botín: How the world’s oldest restaurant has survived 300 years&nbsp;&nbsp;CNN"
-},
-{
-"title": "Jacky Liang funeral: Loved ones from China to New York honor slain Brooklyn chef",
-"date": "2026-12-18",
-"url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kNGZ0SmlySWZ6TFpnaTkyVFRyTTFtc2NDZzMtT2xvbzBVS2hia09fX2l3U2t2VmctMFZnRXllbXR6cjRVZmZVTXk0c1VBeHNUSko4NUNoUjB3dDNwX05JZm1Hb2pFYjFrVVBlR0FoQQ?oc=5",
-"summary": "Jacky Liang funeral: Loved ones from China to New York honor slain Brooklyn chef&nbsp;&nbsp;CNN"
-},
-{
-"title": "Why white extremists are hung up on saying ‘Europa’",
-"date": "2026-12-18",
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBRbTNiRDVqczVCSFE0OEFkM2ZfdHBUVkVpUU9iVWdqcjJ0QnllRUJPTmJjOUZsWjNDcHR5cEg4U2h2LXhRSERiRkVTa2N0dUgxNU4waGJkRW0waTBidHdBN1pTRURMSFB3MnpxUXRKeDBxN1ZYX185aDJYMF9pYTA?oc=5",
-"summary": "Why white extremists are hung up on saying ‘Europa’&nbsp;&nbsp;CNN"
-},
-{
-"title": "A meteoric rise, a secretive supply chain and months of unanswered questions: What documents reveal about the Nvidia scandal",
-"date": "2026-12-18",
-"url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV1gxLVI4cUxfRkR1SVhRdGNJT0tCTjViN3kzdkUydGNmSUx0UWlVUTFpeklWazZqQTNGaEJ6NjBBTkF6RXJ5ZS1XSk9OR2R0N3Z2bXkycjBCaVYwZWwzUlpUaENGYm5CdGlsQ0VmMlh0WGVuQ1VidWQwU3Nabk1RN1R0OFFuVGM?oc=5",
-"summary": "A meteoric rise, a secretive supply chain and months of unanswered questions: What documents reveal about the Nvidia scandal&nbsp;&nbsp;CNN"
-},
-{
-"title": "Trump’s Gaza team employed a new talking point in the Oval Office: Hillary Clinton | CNN Politics",
-"date": "2026-12-18",
-"url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSmNLVnFuQUkyQTNyem1BSkxlTXV5N2J6Y0JyOXBwbE8xRUlzSHVSbmpKWGgwRGRKYVA3amZzSnNPZExSRTBnTzNXd1F2dXVpeEQwcWd1WE9Oc0ZlRk02b0piTmlGdFZiRURVbjFBWVdSYXRsRXEzWXRmSGtnUXZhNUUyVzJHUVZBanlfVXFEVTg?oc=5",
-"summary": "Trump’s Gaza team employed a new talking point in the Oval Office: Hillary Clinton | CNN Politics&nbsp;&nbsp;CNN"
-},
-{
-"title": "Why is US cannabis flooding illegally into Europe?",
-"date": "2026-12-18",
-"url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQNlYwOXV4S1B2Yl8zWHhrMHZOYThYUnFwQktXSHB2U2Z2R0FzRmZZVkJuRXlMTXE5SnAwUk5MNXFISmZFS1lTWnpwbktqaVZ2V0lqWjd5Z0dWbEpoVmF1cUE2YXdveGVuYU9GQzNNYTNObDlmeG5UVk5FMEZCUXRLZ1lqRFhGZTNOY1ZjWUozWVdCdw?oc=5",
-"summary": "Why is US cannabis flooding illegally into Europe?&nbsp;&nbsp;CNN"
-},
-{
-"title": "Trump’s authority in the GOP splinters as scandals consume his presidency",
-"date": "2026-12-18",
-"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5VVko3aVJySW5waXE2RFZhWXN5dWtnTGRvR04xOTR0ZUZFMmN0ZDJBRkE4NFd6c1Q5SDVpMXJkUkZFamdiYjJLNDNMNHMzTW53UDByTE10RDJPNVNuTmdaZnM5QkpJQnJkaHdhckNQMG45MW1GekJDY2JRcFdUUQ?oc=5",
-"summary": "Trump’s authority in the GOP splinters as scandals consume his presidency&nbsp;&nbsp;CNN"
-},
-{
-"title": "American marijuana is illegally invading Europe",
-"date": "2026-12-18",
-"url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOY2p1eGRMdmo1bHU4bnFrZ3lDbEllNHQxekpDM0Z1UWtIUWVUR1J3VEFoWTFHR1RSODFnYm5MY0tFZHRMbHFWNkFUZHlkTmF3S2pnTVphd081QUdaeFZWbmlObWM1LXBhV09QR3NmOHVYTEZQaVEyTUhDeE9UeTVPMHN2cHR3a1lC?oc=5",
-"summary": "American marijuana is illegally invading Europe&nbsp;&nbsp;CNN"
-},
-{
-"title": "DC sues Trump admin to halt eleventh-hour push to approve president’s pet projects",
-"date": "2026-12-18",
-"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdExaQk0xcW1HU0FlZ1Z6aXNBSXEtMXdPcE1hVklXSTFJYkwzdDhmcUpMd0Rfc2RiTDJoMGxDUFJEYkhienVkSkJTbHRIcXd6VUJiTGtKTDFoNl85cVpxMDZlR0x1RGs0NkZJNVZCSVhDWHdOVm9GS3Y0WU1feU0wSQ?oc=5",
-"summary": "DC sues Trump admin to halt eleventh-hour push to approve president’s pet projects&nbsp;&nbsp;CNN"
-},
-{
-"title": "Court rules Texas Tech QB is eligible, clearing the path for him to start playoff game on Saturday",
-"date": "2026-12-18",
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBEcVBWUnZVZlhndmtlUXZwWGU0TnY1S1NQSUM0Qlc0U05POWs0a1daZTFIUy1Ia0c3b1VOaXVKNG5KNWs2WVF2VVRNNFEwT2hSOU81bkJBdGVaakhtRVN2RWFya3RxWXE0c21IV280dy02M3M2MFBpYXc5dWdmR1k?oc=5",
-"summary": "Court rules Texas Tech QB is eligible, clearing the path for him to start playoff game on Saturday&nbsp;&nbsp;CNN"
-},
-{
-"title": "Private jet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals",
-"date": "2026-12-17",
-"url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNzQ2S2Y0TGdSVEFrZGNIdzVBMzlSdURFRWQweGZDU0pNamFxeEZGWlV0dFFra0pINkN3dU9mSEppZjZWeGdvNXlLT3NSRWR4V1FtR1pwZnNVZkZKZHZmcUpxaEd4RXNjekI0eXdJQi04MGs1aWtHdVVTejJ3OU5UOGJPVmZBdw?oc=5",
-"summary": "Private jet that plummeted into the ground in Florida was breaking apart in midair, NTSB reveals&nbsp;&nbsp;CNN"
-},
-{
-"title": "Jimmy Kimmel renews contract with ABC, months after Trump demanded his firing",
-"date": "2026-12-17",
-"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSlJscXQ1QU93eHRiVW9taE9LU0tYV0duR0g4T1d0Y0JTVnNWMUxrTFJFSTRLVzBLNnd6U2FCR1lWOGZVOFVIenBoZzlBMDEtVm1MNU83UnRaUEY2YUhYdkxDdDFLRC1lNnhrMmNRc2J2RHRta0tBS3p3MXVOenpudQ?oc=5",
-"summary": "Jimmy Kimmel renews contract with ABC, months after Trump demanded his firing&nbsp;&nbsp;CNN"
-},
-{
-"title": "Federal charges announced in two violent NYC subway attacks as officials vow to crack down on repeat offenders",
-"date": "2026-12-17",
-"url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE05OHg4WlN5NkZSNnRQV2lnRVhaZC1SaEV3QV9DNi1EUzVDMGk2RFRPMjVFMW1EQ0hCTUNPSTZKczZfZFp2dzJCeUpuTTVrY0NDZXVTUGhkYzEyZEstbUZIaW5tXy1VQThaUV9XeXh0SWpCRVhEVmkw?oc=5",
-"summary": "Federal charges announced in two violent NYC subway attacks as officials vow to crack down on repeat offenders&nbsp;&nbsp;CNN"
-},
-{
-"title": "New York Attorney General Letitia James opened probe into Nvidia",
-"date": "2026-12-17",
-"url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQm81QmFENExSMHVsd3hXNFF5TzJ3a1ctTjRpQktNUy1pMVFHZ3VsODVMNFJHWlZIdm44cUNzRjBmZTF3ZmZhMXNYLUh2b0tLOUlacE83ZTJ1NjVrYktka2lhaUpZU0czbndhQVVHQ0d1Y0dTVzkzbXpZdmtmUXhlTnBRaW9YS2lveHhXUEF3?oc=5",
-"summary": "New York Attorney General Letitia James opened probe into Nvidia&nbsp;&nbsp;CNN"
-},
-{
-"title": "Trump’s angry comments about corruption betray a major GOP problem",
-"date": "2026-12-17",
-"url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TVlVyaEF6NmhLUjV6OExlbWZYUWVuYmFYV1h1dkxIV29pTjNLeUFtTlFzSS1nWFpQVm5Lb1dMTEVhRkdQSHJUbE1jX0VQUmxsMHlEWU9pYk1Eak5mcENJME00Q1AyNWYyZ1RRNEZGd3VFSjJtV1dzZVdZa2Vodnc?oc=5",
-"summary": "Trump’s angry comments about corruption betray a major GOP problem&nbsp;&nbsp;CNN"
-},
-{
-"title": "Bucky Irving’s future unclear after social media posts indicate possible shocking retirement",
-"date": "2026-12-17",
-"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE94Y3NMT1RvQk9RWUdzS1dvUGtTTUJQdmxlel9Rdy1GQVQ5S3ZjczJ0Y3FlX1YzckU2LVJ1OW9qd3ZEN0l3UUdfVlc3UHdnRG9LdHV5VVB6ZENKcnBBT3liNElvWnlJSnN3M0paMVBhRlFDZkZm?oc=5",
-"summary": "Bucky Irving’s future unclear after social media posts indicate possible shocking retirement&nbsp;&nbsp;CNN"
-},
-{
-"title": "Venezuelan delivery driver shot by ICE officer in Texas received no additional time in prison",
-"date": "2026-12-17",
-"url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKVkJ4SEszYTFrVnRWMHNMNUgyc0ZlZjNlQ1VwSUhLN2tSd05UUmVGd2hLQUJOX3gyMjZpNWw3dVQ5VEFONF9kaV85a1hPMXk0aDM1QkFQX2NVaDM2OXNaQk1VTnNxZDluMHJVQ2JwYjN2dEc4bHpvNEIyTTZCZw?oc=5",
-"summary": "Venezuelan delivery driver shot by ICE officer in Texas received no additional time in prison&nbsp;&nbsp;CNN"
-},
-{
-"title": "Lutnick faces Senate over Nvidia scandal with few friends and no plans to apologize",
-"date": "2026-12-17",
-"url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rMklZRlpwcHdzM09YM3lCYWRsU2VicWIxZFlsVlE5SGNoaUpRSDlpZ3dfSnhEYkdqdWRLTzRVaG9YV0ZqdG96V1JKTjBOUjVrbDRNbkhFWlEyNnpOOUd1YzFnQWlYWkc4LWR0MVdB?oc=5",
-"summary": "Lutnick faces Senate over Nvidia scandal with few friends and no plans to apologize&nbsp;&nbsp;CNN"
-},
-{
-"title": "CFP warns Texas Tech it will forfeit its playoff game if QB Castellanos plays while ineligible",
-"date": "2026-12-17",
-"url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkSWFGNGR4dWxKQlVjcjJUZWRmZ2c5V3F2cVVyQ2Z5THJQOW9oN0NzeUx2NjFyeEJqRThURG5IMTRUZ054MGVpQ1JvblRQSFd1ak01ZU05cVFvVHZKeWQ3cU1IOXlGRHltNURDMG9WOVlDbTh5?oc=5",
-"summary": "CFP warns Texas Tech it will forfeit its playoff game if QB Castellanos plays while ineligible&nbsp;&nbsp;CNN"
 }
 ],
-"lastOk": "2026-12-22 12:06"
+"lastOk": "2026-12-23 10:59"
 },
 "bbc": {
 "label": "BBC",
 "items": [
+{
+"title": "Trump confirms deal to sell historic property near White House to his library foundation",
+"date": "2026-12-23",
+"url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+"summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law."
+},
+{
+"title": "SpaceX makes historic double catch of Starship rocket",
+"date": "2026-12-23",
+"url": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+"summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered."
+},
+{
+"title": "What we know about Ukraine's new ballistic missile",
+"date": "2026-12-23",
+"url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
+"summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time."
+},
+{
+"title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
+"date": "2026-12-23",
+"url": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss",
+"summary": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile."
+},
+{
+"title": "Six members of Maradona's medical team guilty of contributing to his death",
+"date": "2026-12-23",
+"url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+"summary": "Maradona died while recovering at home from brain surgery to remove a blood clot."
+},
+{
+"title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
+"date": "2026-12-23",
+"url": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
+"summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump."
+},
+{
+"title": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+"date": "2026-12-23",
+"url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+"summary": "Rubiales was convicted for kissing captain Jenni Hermoso without her consent after the 2023 World Cup final."
+},
+{
+"title": "Houthis and Yemen government trade blame after strike kills 17",
+"date": "2026-12-23",
+"url": "https://www.bbc.co.uk/news/articles/crz99pyd2xn3o?at_medium=RSS&at_campaign=rss",
+"summary": "The Houthis say Saudi aircraft bombed a camp of civilians, but the government says a Houthi ballistic missile hit the area."
+},
+{
+"title": "Johannesburg mayor cuts services to Nigerian diplomatic mission over unpaid bill",
+"date": "2026-12-23",
+"url": "https://www.bbc.co.uk/news/articles/c6n88y4lkl92o?at_medium=RSS&at_campaign=rss",
+"summary": "The cash-strapped city faces pressure to raise revenue as it has less than 14 days operating cash."
+},
+{
+"title": "Nigeria shuts border crossings after influx of Arabs expelled from Niger",
+"date": "2026-12-23",
+"url": "https://www.bbc.co.uk/news/articles/cxvgg3pz8zl2o?at_medium=RSS&at_campaign=rss",
+"summary": "Nigeria is in talks with Chad over the possible relocation of nearly 13,000 Arab migrants, authorities say."
+},
 {
 "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
 "date": "2026-12-22",
@@ -3374,6 +3455,84 @@
 "date": "2026-12-22",
 "url": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
 "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas."
+},
+{
+"title": "China and EU criticise US move to restrict AI chip exports",
+"date": "2026-12-22",
+"url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+"summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws."
+},
+{
+"title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+"date": "2026-12-22",
+"url": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss",
+"summary": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\"."
+},
+{
+"title": "Iran blames US for deadly drone strike in Iraq",
+"date": "2026-12-22",
+"url": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss",
+"summary": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi."
+},
+{
+"title": "India bans foreigners from joining anti-government protests",
+"date": "2026-12-22",
+"url": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss",
+"summary": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest."
+},
+{
+"title": "Singapore jails man who punched passenger for reclining seat on flight",
+"date": "2026-12-22",
+"url": "https://www.bbc.co.uk/news/articles/cq5yy0rmyyddo?at_medium=RSS&at_campaign=rss",
+"summary": "Inbaraj punched a passenger in the right eye and on his head after he refused to put his seat upright."
+},
+{
+"title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
+"date": "2026-12-22",
+"url": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
+"summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety."
+},
+{
+"title": "Beirut port blast judge issues new arrest warrants for former senior officials",
+"date": "2026-12-22",
+"url": "https://www.bbc.co.uk/news/articles/cvlyy8xxzl5po?at_medium=RSS&at_campaign=rss",
+"summary": "Thirty people, including a former prime minister, have already been summoned to appear before a judge."
+},
+{
+"title": "US passes bill to ban prediction market bets on death and war",
+"date": "2026-12-22",
+"url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+"summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets."
+},
+{
+"title": "Inside the fight to stop Ebola spreading in DR Congo",
+"date": "2026-12-22",
+"url": "https://www.bbc.co.uk/news/videos/cqm22nj0zl2no?at_medium=RSS&at_campaign=rss",
+"summary": "Dr Geraldine O'Hara, who specialises in infectious diseases has been helping tackle the outbreak of the virus."
+},
+{
+"title": "SpaceX successfully catches booster after Starship rocket launch",
+"date": "2026-12-22",
+"url": "https://www.bbc.co.uk/news/videos/cqg77970yn5lo?at_medium=RSS&at_campaign=rss",
+"summary": "The launch comes a day after it was called off on Sunday due to propellant leaks at the launchpad."
+},
+{
+"title": "'They want to traumatise a generation': Iranians tell of escalating torture and executions",
+"date": "2026-12-22",
+"url": "https://www.bbc.co.uk/news/articles/c9vg2rj3erdmo?at_medium=RSS&at_campaign=rss",
+"summary": "Rights groups say Iran has intensified its use of torture against detainees since the January crackdown."
+},
+{
+"title": "'I outgrew Canada': Some Africans are moving back home - but it's not always easy",
+"date": "2026-12-22",
+"url": "https://www.bbc.co.uk/news/articles/cklywrzy2yqdo?at_medium=RSS&at_campaign=rss",
+"summary": "While many Africans are seeking to leave, some of those with roots on the continent are going in the other direction."
+},
+{
+"title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+"date": "2026-12-22",
+"url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+"summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats."
 },
 {
 "title": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
@@ -4076,147 +4235,9 @@
 "date": "2026-12-16",
 "url": "https://www.bbc.co.uk/news/articles/cqly40gg0jglo?at_medium=RSS&at_campaign=rss",
 "summary": "The UN's human rights chief condemns the country's powerful gangs but calls for an investigation into the tactics used to combat them."
-},
-{
-"title": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-"date": "2026-12-16",
-"url": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-"summary": "Around 1,000 prisoners were exchanged on Tuesday, with more expected in coming days."
-},
-{
-"title": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
-"date": "2026-12-16",
-"url": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
-"summary": "Five young men have come forward with sexual assault allegations against the former owners of a major US immigration business."
-},
-{
-"title": "Avengers Doomsday: Reviews pan Marvel's hyped reunion",
-"date": "2026-12-16",
-"url": "https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss",
-"summary": "Critics have questioned if Marvel's multiverse crossover blockbuster is the worst ever film from the franchise."
-},
-{
-"title": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
-"date": "2026-12-16",
-"url": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
-"summary": "Crime, teenage pregnancy and a lack of safe spaces for children are among the challenges facing families in Kibera slum."
-},
-{
-"title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-"date": "2026-12-16",
-"url": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-"summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war."
-},
-{
-"title": "France's National Rally criticised over plan to attend tribute to Auschwitz survivor",
-"date": "2026-12-16",
-"url": "https://www.bbc.co.uk/news/articles/cmpqrg33388yo?at_medium=RSS&at_campaign=rss",
-"summary": "Marine Le Pen said a national tribute was for the whole country after Ginette Kolinka's family urged the National Rally not to take part."
-},
-{
-"title": "Former Ohio missionary jailed for 33 years for child sexual abuse in Haiti",
-"date": "2026-12-16",
-"url": "https://www.bbc.co.uk/news/articles/cj62pyx0zvlro?at_medium=RSS&at_campaign=rss",
-"summary": "Jeriah West, 45, told police he had molested more than 30 boys in Haiti over the course of 15 years."
-},
-{
-"title": "Five dead after eating anthrax-infected hippo meat in Kenya",
-"date": "2026-12-16",
-"url": "https://www.bbc.co.uk/news/articles/c6205rz9np0ro?at_medium=RSS&at_campaign=rss",
-"summary": "Authorities are urging people to avoid slaughtering livestock at home and have announced quarantine measures."
-},
-{
-"title": "Kagame hits back at EU over sanctions on Rwanda's new mining minister",
-"date": "2026-12-16",
-"url": "https://www.bbc.co.uk/news/articles/cqvg2jeklk7do?at_medium=RSS&at_campaign=rss",
-"summary": "Kagame dismissed the sanctions, saying they were an act of \"contempt\" and an attempt to punish Rwanda."
-},
-{
-"title": "'Agonising wait' for families of miners trapped in India's West Bengal",
-"date": "2026-12-16",
-"url": "https://www.bbc.co.uk/news/videos/ck7v2pg5jyq3o?at_medium=RSS&at_campaign=rss",
-"summary": "The BBC's South Asia correspondent Azadeh Moshiri reports from the scene as rescuers try to reach the remaining trapped miners."
-},
-{
-"title": "Unrest challenges Lebanese government's pledge to disarm Hezbollah",
-"date": "2026-12-16",
-"url": "https://www.bbc.co.uk/news/articles/c3rrgyz9gj4qo?at_medium=RSS&at_campaign=rss",
-"summary": "At the heart of the standoff is an issue that has long divided the country: Hezbollah's arsenal, and the question of who has the right to keep weapons."
-},
-{
-"title": "Trump says 'it takes two to tango' to end war in Ukraine after Putin addresses G20",
-"date": "2026-12-15",
-"url": "https://www.bbc.co.uk/news/articles/c5y4jzjxy7wko?at_medium=RSS&at_campaign=rss",
-"summary": "The US president was pushing back against criticism from European leaders of Russian President Vladimir Putin at the G20 summit in Miami."
-},
-{
-"title": "What's at stake as Trump and Xi meet for the fourth time this year?",
-"date": "2026-12-15",
-"url": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
-"summary": "Their relationship faces several hurdles as they prepare to meet for the fourth and final time this year."
-},
-{
-"title": "Hope and anguish as Indian miners remain trapped since Sunday",
-"date": "2026-12-15",
-"url": "https://www.bbc.co.uk/news/articles/cm2klej1zw49o?at_medium=RSS&at_campaign=rss",
-"summary": "More than 50 miners are trapped underground after a coal mine explosion in West Bengal state on Sunday."
-},
-{
-"title": "Tesla's self-driving system approved for whole of EU",
-"date": "2026-12-15",
-"url": "https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss",
-"summary": "Tesla says the approval is a \"positive step towards UK release\" of the technology, but campaigners have raised safety concerns."
-},
-{
-"title": "South Africa's top court strikes down rape law in landmark ruling on consent",
-"date": "2026-12-15",
-"url": "https://www.bbc.co.uk/news/articles/ck792p1rv0xyo?at_medium=RSS&at_campaign=rss",
-"summary": "The landmark ruling closes a legal loophole that denied some survivors of sexual violence justice."
-},
-{
-"title": "Oklahoma town reels after police force quits following violent traffic stop",
-"date": "2026-12-15",
-"url": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-"summary": "A police officer used a stun gun on a 70-year-old woman, causing a fallout that has led to events being cancelled."
-},
-{
-"title": "Venezuela pardons more than 1,000 people detained over political protests",
-"date": "2026-12-15",
-"url": "https://www.bbc.co.uk/news/articles/cq5y1nxd2jkxo?at_medium=RSS&at_campaign=rss",
-"summary": "More than 141 political prisoners were released in the hours after the decree, an advocacy group confirmed."
-},
-{
-"title": "Three people injured after planes clip tails at JFK airport in New York",
-"date": "2026-12-15",
-"url": "https://www.bbc.co.uk/news/articles/cqvg20m52zm1o?at_medium=RSS&at_campaign=rss",
-"summary": "Authorities say three people received minor injuries and that the airport is running as normal."
-},
-{
-"title": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-"date": "2026-12-15",
-"url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-"summary": "The prominent Brazilian Indigenous leader first took his Amazon advocacy to the world when he toured with Sting in the 1980s."
-},
-{
-"title": "Top court asks for Air India crash report to be submitted confidentially",
-"date": "2026-12-15",
-"url": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
-"summary": "Global standards on aircraft accident investigations require countries to make reports public."
-},
-{
-"title": "US star Dionne Warwick, 86, announces retirement from performing",
-"date": "2026-12-15",
-"url": "https://www.bbc.co.uk/news/articles/c5vg2j7zp4mvo?at_medium=RSS&at_campaign=rss",
-"summary": "Warwick wrote on social media that, after an almost 66-year career, her feet were getting \"a little tired\"."
-},
-{
-"title": "Ghana's controversial anti-LGBT bill heads to president for approval",
-"date": "2026-12-15",
-"url": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
-"summary": "The legislation is among the toughest in Africa, with jail terms for anyone convicted of \"promoting\" homosexuality."
 }
 ],
-"lastOk": "2026-12-22 12:06"
+"lastOk": "2026-12-23 10:59"
 }
 }
 }
